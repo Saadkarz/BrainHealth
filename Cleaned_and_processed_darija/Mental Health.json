@@ -1,0 +1,1935 @@
+[
+  {
+    "question": "شنو هي هجومات الخوف؟",
+    "context_question": "هجومات الخوف وأعراضها",
+    "answer": "هجومات الخوف كتجي فجأة وكتكون مصحوبة بأعراض بدنية بحال ضربات القلب وضيق التنفس. هاد الهجومات كتوقع بلا سبب واضح، وكتكون علامة على اضطراب الهلع.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "هجومات الخوف وأعراضها",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس",
+        "ضربات القلب"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي أعراض هجوم الخوف؟",
+    "context_question": "أعراض هجوم الخوف",
+    "answer": "أعراض هجوم الخوف كتكون خفقان القلب والخوف من الموت. من المهم استشارة طبيب نفسي إذا كنت كتعاني من هاد الأعراض.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "أعراض هجوم الخوف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "خفقان القلب",
+        "الخوف من الموت"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي أنواع الأمراض العقلية؟",
+    "context_question": "أنواع الأمراض العقلية",
+    "answer": "كاين بزاف ديال الأمراض العقلية، بحال اضطرابات القلق والاكتئاب. هاد الأنواع كيمكن تأثر على الناس بطرق مختلفة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "أنواع الأمراض العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو كيعني المرض العقلي؟",
+    "context_question": "شنو هو المرض العقلي؟",
+    "answer": "المرض العقلي هو اضطراب كيأثر على التفكير والمزاج والسلوك. كاينين أنواع مختلفة بحال القلق والاكتئاب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تعريف المرض العقلي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش تقدر تعالج مرض عقلي؟",
+    "context_question": "كيفاش تعالج مشاكل صحة عقلية؟",
+    "answer": "علاج المرض العقلي كيتطلب استشارة طبيب نفسي. العلاج كيتضمن تقييم شامل وخطة علاجية خاصة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علاج الاضطرابات العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش المرضى لي كيعانيو من الفصام عنيفين؟",
+    "context_question": "المرضى الفصاميين عنيفين؟",
+    "answer": "معظم المصابين بالفصام ماكيكونوش عنيفين. العنف كيتعلق بالمرحلة الحادة من المرض أو تعاطي المخدرات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "عنف مرضى الفصام",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نديرو التوتر؟",
+    "context_question": "كيفاش نديرو التوتر؟",
+    "answer": "يمكن تخفيف التوتر من خلال تحديد المحفزات وممارسة التنفس العميق. النشاط البدني والتأمل كيساعدو كذلك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "إدارة التوتر والضغط",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش الدراري عندهوم مشاكل في الصحة العقلية؟",
+    "context_question": "الدراري عندهوم مشاكل في الصحة العقلية؟",
+    "answer": "نعم، الأطفال والمراهقين يمكن يعانيو من مشاكل الصحة العقلية. من المهم التعامل مع هاد المشاكل في وقت مبكر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "مشاكل الصحة العقلية عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الآثار الجانبية ديال الدوا؟",
+    "context_question": "الآثار الجانبية ديال الدوا",
+    "answer": "الأدوية النفسية كيمكن تسبب آثار جانبية بحال النعاس والدوخة. من الضروري التواصل مع الطبيب إذا حسيت بهاد الأعراض.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "آثار جانبية للأدوية النفسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "النعاس",
+        "الدوخة"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو خاصني ندير اذا كنت خايف على صحتي العقلية؟",
+    "context_question": "شنو خاصني ندير إذا كنت خايف على صحتي العقلية؟",
+    "answer": "من الضروري تتحدث مع شخص كتثق فيه أو تطلب المساعدة من طبيب نفسي. هاد الخطوات مهمة للحفاظ على صحتك العقلية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "ماذا تفعل إذا قلقت على صحتك العقلية؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كيصاب شي واحد بمرض عقلي؟",
+    "context_question": "كيفاش كيصاب شخص بمرض عقلي؟",
+    "answer": "الأسباب كيمكن تكون جينية أو تجارب صعبة. الظروف الاجتماعية والاقتصادية كتلعب دور كبير فالصحة العقلية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "كيف يصاب الشخص بمرض عقلي؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "المرض العقلي هو اضطراب مزمن؟",
+    "context_question": "هل المرض العقلي هو اضطراب مزمن؟",
+    "answer": "بزاف من الأمراض العقلية كيتعتابرو مزمنين. كيتطلبو إدارة مستمرة، وكل حالة كتعتمد على الشخص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "هل المرض العقلي مزمن؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش ناس فالعالم ماتوا بالانتحار كتر من القتل؟",
+    "context_question": "هل أكثر الناس في العالم يموتون بالانتحار أكثر من القتل؟",
+    "answer": "بزاف من الناس كيموتو بالانتحار أكثر من القتل. هاد القضية كتأثر على المجتمعات وخصها اهتمام كبير.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "الصحة العقلية",
+    "article_title": "الانتحار أم القتل: أيهما أكثر؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش 90% من الناس اللي تيحاولو كانو مصابين بمرض عقلي؟",
+    "context_question": "هل 90% من الناس الذين يحاولون الانتحار كانوا مصابين بمرض عقلي؟",
+    "answer": "صحيح، بزاف من الناس اللي تيحاولو كيعانيو من مشاكل عقلية. خاصنا نتعاملو مع هاد الموضوع بتفهم وتعاطف، حيث الانتحار مسألة معقدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "هل 90% من محاولي الانتحار مصابون بمرض عقلي؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي أفضل الموارد للوقاية من الانتحار؟",
+    "context_question": "ما هي أفضل الموارد للوقاية من الانتحار؟",
+    "answer": "من المهم تهضر مع مختص في الصحة العقلية أو شخص ثايق فحياتك. الدعم هو علامة على القوة، وخاصك ما تخافش تطلب المساعدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "موارد للوقاية من الانتحار",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "علاش صعيب ناخدو تغطية طبية لمشاكل الصحة العقلية؟",
+    "context_question": "لماذا من الصعب الحصول على تغطية طبية لمشاكل الصحة العقلية؟",
+    "answer": "كاين بزاف ديال العوامل اللي كتخلي الحصول على تغطية طبية صعيب. شركات التأمين كتفرض قيود على التغطية، وكتعتبر بعض الحالات موجودة من قبل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "لماذا صعب الحصول على تغطية طبية للصحة العقلية؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كتأثر الصحة العقلية على الصحة الجسدية؟",
+    "context_question": "كيف تؤثر الصحة العقلية على الصحة الجسدية؟",
+    "answer": "الصحة العقلية والبدنية مرتبطين. الضغط العصبي يمكن يضعف الجهاز المناعي وكيزيد من خطر الأمراض.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "تأثير الصحة العقلية على الصحة الجسدية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش الصحة العقلية تسبب تشنجات؟",
+    "context_question": "هل الصحة العقلية تسبب تشنجات؟",
+    "answer": "نعم، الصحة العقلية يمكن تلعب دور في التشنجات. التوتر والقلق يمكن يسببوا تشنجات عند بعض الأشخاص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "هل الصحة العقلية تسبب تشنجات؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تشنجات"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش ممكن أن مشاكل الصحة العقلية تسبب في الإدمان؟",
+    "context_question": "كيف يمكن أن تؤدي مشاكل الصحة العقلية إلى الإدمان؟",
+    "answer": "بزاف من الناس اللي عندهم مشاكل عقلية كيتعاطاو المخدرات أو الكحول باش يخففو من الأعراض. هادشي يمكن يسبب مشاكل أكبر على المدى البعيد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الصحة العقلية",
+    "article_title": "كيف تؤدي مشاكل الصحة العقلية إلى الإدمان",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كانحبس لأفكار لإنتحارية؟",
+    "context_question": "كيف يمكن التغلب على الأفكار الانتحارية؟",
+    "answer": "خاصك تعرف بلي الأمور كتتغير. من المهم تهضر مع مختص أو شخص ثايق فحياتك. ما تخليش مشاعرك تأثر عليك بوحدك.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "الصحة العقلية",
+    "article_title": "كيف التغلب على الأفكار الانتحارية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شحال الكحول كيتعتابر 'كثير'؟",
+    "context_question": "شرب الكحول كيتحدد حسب الصحة الفردية",
+    "answer": "شرب الكحول كيتحدد حسب الصحة الفردية والتسامح. بشكل عام، كيتعتبر مشروب واحد في اليوم للعيالات وجوج للرجال كافيين. لكن خاص الواحد يكون واعي بالأعراض السلبية اللي ممكن يسببها.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "شرب الكحول حسب الصحة الفردية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش يقدرو يعالجو لإدمان؟",
+    "context_question": "الإدمان ممكن يعالج، ولكن كل حالة كتعتمد على الشخص والدعم المتوفر",
+    "answer": "الإدمان ممكن يعالج، ولكن كل حالة كتعتمد على الشخص والدعم المتوفر. بعض الناس كيتعافاو بسرعة، وآخرين يحتاجو وقت أطول. بناء علاقة ثقة مع المعالج كيساعد بزاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علاج الإدمان يعتمد على الشخص والدعم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش من الطبيعي أن شي واحد كبير يكون مكتئب؟",
+    "context_question": "الاكتئاب عند الكبار في السن ماشي طبيعي",
+    "answer": "ماشي طبيعي أن الكبار في السن يحسو بالاكتئاب، ولكن بزاف منهم ما كيتعرفوش على الأعراض. الاكتئاب عندهم كيتطلب علاج، وماشي جزء من التقدم في العمر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الاكتئاب عند الكبار ليس طبيعيا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الاكتئاب"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش العلاج النفسي بديل عن الدوا؟",
+    "context_question": "العلاج النفسي والدوا كيلعبو دور مختلف ولكن مكملين",
+    "answer": "العلاج النفسي والدوا كيلعبو دور مختلف ولكن مكملين. العلاج النفسي كيعاون على معالجة القضايا النفسية والعاطفية. من المهم الجمع بين العلاجين لتحقيق أفضل نتائج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "العلاج النفسي والدواء متكاملان",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو خاصني ندير اذا كنت عارف شي واحد كايبان ليه أعراض اضطراب عقلي خطير؟",
+    "context_question": "شخص يظهر أعراض اضطراب عقلي خطير",
+    "answer": "خاصك تهضر معاه بلطف وتهتم بصحته. عبر على قلقك وسمع ليه مزيان. من المهم توجيهه لطلب المساعدة من مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "التعامل مع شخص لديه اضطراب عقلي خطير",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي بعض الإشارات التحذيرية ديال المرض العقلي؟",
+    "context_question": "علامات تحذيرية للمرض العقلي",
+    "answer": "بعض العلامات تشمل الصداع المستمر وتغيرات المزاج. الانسحاب من الأنشطة الاجتماعية كيدل على مشاكل. إذا لاحظتي هاد الأعراض، خاصك تطلبي المساعدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علامات تحذيرية للمرض العقلي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الصداع",
+        "تغيرات المزاج"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شحال هي الأمراض العقلية الشائعة؟",
+    "context_question": "الأمراض العقلية شائعة بزاف",
+    "answer": "الأمراض العقلية شائعة بزاف، واحد من كل أربعة ناس يعاني من مشكلة فالصحة العقلية. الحالات كتشمل القلق والاكتئاب والفصام.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الأمراض العقلية شائعة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "مرة وحدة يكون عند شي واحد مرض عقلي، واش يقدر يعاود يتحسن مرة أخرى؟",
+    "context_question": "الأشخاص المصابين بأمراض عقلية يمكن أن يتحسنوا",
+    "answer": "بزاف من الناس اللي عندهم أمراض عقلية كيتحسنو مع الدعم المناسب. الانتعاش كيتطلب وقت وجهد، وكل واحد عندو تجربته الخاصة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تحسن الأشخاص المصابين بأمراض عقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي العوامل النفسية لي كتتسبب في المرض العقلي؟",
+    "context_question": "العوامل النفسية المسببة للأمراض العقلية",
+    "answer": "العوامل الوراثية والصدمة كيلعبو دور كبير فالأمراض العقلية. التجارب المؤلمة كيمكن تسبب اضطرابات عقلية. من المهم التعرف على هاد العوامل للوقاية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "العوامل النفسية للأمراض العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش ناس يمرضو عقليا بلا دوا؟",
+    "context_question": "الأشخاص المصابون بأمراض عقلية يمكن أن يتعالجوا بدون أدوية",
+    "answer": "بعض الناس يقدرو يديرو بدون دوا، ولكن العلاج النفسي كيلعب دور كبير. تغييرات فأسلوب الحياة كيمكن تساعد فالصحة العقلية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علاج الأمراض العقلية بدون أدوية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الفرق بين الذهان والعصب؟",
+    "context_question": "الفرق بين الذهان والعصب",
+    "answer": "الذهان هو اضطراب كيتميز بفقدان التواصل مع الواقع. العصب هو حالة طبية خطيرة ولكن يمكن علاجها.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الفرق بين الذهان والعصب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "ذهان",
+        "عصب"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو الفرق بين القلق والإجهاد؟",
+    "context_question": "الفرق بين القلق والإجهاد",
+    "answer": "القلق والإجهاد مختلفين. الإجهاد غالبا كيكون بسبب ضغوطات خارجية، بينما القلق كيتعلق بالخوف من تهديدات محتملة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الفرق بين القلق والإجهاد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "قلق",
+        "إجهاد"
+      ],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو الفرق بين الاكتئاب والحزن؟",
+    "context_question": "الفرق بين الاكتئاب والحزن",
+    "answer": "الحزن شعور طبيعي، لكن الاكتئاب هو حالة أكثر خطورة. إذا كان الحزن كيأثر على حياتك بشكل كبير، خاصك تطلب المساعدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الفرق بين الاكتئاب والحزن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حزن",
+        "اكتئاب"
+      ],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [
+        "اكتئاب"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نلقى حق مهني ديال الصحة العقلية لابني ولا ليا؟",
+    "context_question": "كيفية الحصول على مساعدة مهنية للصحة العقلية",
+    "answer": "حدد شواغلكم الصحية، وتواصل مع الناس اللي عندهم تجارب إيجابية. تقدر تسول الطبيب ديالك باش يعطيك توصيات.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "كيفية الحصول على مساعدة مهنية للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نعرف أن الدوا كيخدم؟",
+    "context_question": "كيفية معرفة فعالية الدواء",
+    "answer": "إذا حسيت بتحسن في الأعراض، هادشي علامة مزيانة. ولكن خاصك ما توقفش الدوا بلا استشارة الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفية معرفة فعالية الدواء",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "هل يمكن ليا نشرب الشراب ونتاخد المضاد للاكتئاب؟",
+    "context_question": "تناول الكحول مع المضادات للاكتئاب",
+    "answer": "لا، الجمع بين الكحول والمضادات للاكتئاب يمكن يسبب آثار سلبية. خاصك تتجنب الكحول باش تحافظ على فعالية الدوا.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "تناول الكحول مع المضادات للاكتئاب",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضاد للاكتئاب"
+      ],
+      "sympt": [],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [
+        "اكتئاب"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الآثار الجانبية المعروفة للارتجاع العصبي؟",
+    "context_question": "الآثار الجانبية للارتجاع العصبي",
+    "answer": "الارتجاع العصبي آمن بشكل عام، ولكن بعض الناس كيشعروا بالتعب أو صداع خفيف. خاصك تناقش أي مخاوف مع الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "الآثار الجانبية للارتجاع العصبي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تعب",
+        "صداع"
+      ],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [
+        "ارتجاع عصبي"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش غادي ندمن الدوا؟",
+    "context_question": "خطر الإدمان على الدواء",
+    "answer": "الإدمان كيتعلق بكيفية استعمال الدوا. إذا كنت كتاخد الدوا بشكل مفرط، خاصك تراقب نفسك وتطلب المساعدة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "خطر الإدمان على الدواء",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الآثار طويلة المدى ديال تناول الأدوية الخاصة بالمرض العقلي؟",
+    "context_question": "الآثار طويلة المدى للأدوية النفسية",
+    "answer": "الأدوية النفسية آمنة بشكل عام، ولكن يمكن يكون عندها آثار جانبية. من المهم المراقبة مع الطبيب لتفادي المخاطر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الآثار طويلة المدى للأدوية النفسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة النفسية"
+      ],
+      "disease": [
+        "مرض عقلي"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نعاونو صاحبي لي كيعاني من مرض عقلي وكيحبس الدوا؟",
+    "context_question": "كيفية مساعدة صديق يعاني من مرض عقلي ويتوقف عن تناول الدواء",
+    "answer": "شجعو على التواصل وكونو معاه فهاد الرحلة. خاصك تعرف الحالة ديالو وأهمية الالتزام بالعلاج. يمكن لطبيب نفسي يعاونو فهاد الشي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفية مساعدة صديق يعاني من مرض عقلي ويتوقف عن تناول الدواء",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "مرض عقلي"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش مضاد الاكتئاب يقدر يزيد من أفكار الانتحار؟",
+    "context_question": "هل أدوية مضادة للاكتئاب يمكن أن تزيد من أفكار الانتحار؟",
+    "answer": "إيوا، هادشي ممكن. خاصك تكوني على اتصال مع الطبيب ديالك وتشاركي معاه المخاوف ديالك. التواصل المفتوح مهم باش تضمني السلامة ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "هل أدوية مضادة للاكتئاب يمكن أن تزيد من أفكار الانتحار؟",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضاد الاكتئاب"
+      ],
+      "sympt": [
+        "أفكار الانتحار"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين آثار سلبية من توقف مضادات الاكتئاب؟",
+    "context_question": "هل هناك آثار سلبية من التوقف المفاجئ لأدوية مضادة للاكتئاب؟",
+    "answer": "إيوا، كاين آثار سلبية إذا توقفت فجأة. خاصك تشاور مع الطبيب ديالك قبل ما توقف الدوا. العلاج كيتطلب تخفيض الجرعة بالتدريج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "هل هناك آثار سلبية من التوقف المفاجئ لأدوية مضادة للاكتئاب؟",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضادات الاكتئاب"
+      ],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش خاصني ناخد الدوا طول حياتي؟",
+    "context_question": "هل سأحتاج إلى تناول الدواء مدى الحياة؟",
+    "answer": "بزاف من الأمراض العقلية كتطلب علاج طويل الأمد. خاصك تتشاور مع الطبيب باش يعرفو شنو هو الأنسب ليك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "هل سأحتاج إلى تناول الدواء مدى الحياة؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو اضطراب الأرق؟",
+    "context_question": "ما هو اضطراب الأرق؟",
+    "answer": "اضطراب الأرق هو صعوبة فالنوم أو الاستمرار فيه. خاص الأعراض تكون موجودة ثلاث مرات فالأسبوع لمدة ثلاثة شهور. كتأثر على الحياة اليومية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "ما هو اضطراب الأرق؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صعوبة في النوم"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "اضطراب الأرق"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الاكتئاب الكبير؟",
+    "context_question": "ما هو الاكتئاب الكبير؟",
+    "answer": "الاكتئاب الكبير هو حالة نفسية كتعاني فيها من مشاعر الحزن وفقدان الاهتمام. خاص تكون عندك خمسة أعراض على الأقل باش يتم تشخيصك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "ما هو الاكتئاب الكبير؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "مشاعر الحزن",
+        "فقدان الاهتمام"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "الاكتئاب الكبير"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نحسن صحتك العقلية مع سرطان البروستات؟",
+    "context_question": "كيف يمكن تحسين الصحة العقلية مع سرطان البروستات؟",
+    "answer": "تحدث مع الأصدقاء أو العائلة على مشاعرك. فهم الحالة ديالك يقدر يعاونك. مجموعات الدعم كتكون مفيدة بزاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تحسين الصحة العقلية مع سرطان البروستات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "سرطان البروستات"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الصدمة العنصرية؟",
+    "context_question": "ما هي الصدمة العنصرية؟",
+    "answer": "الصدمة العنصرية هي الأضرار النفسية الناتجة عن التعرض للعنصرية. كتأثر على الصحة العقلية وكتسبب القلق والخوف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الصدمة العنصرية وتأثيرها النفسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "القلق",
+        "الخوف"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "الصدمة العنصرية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش العنصرية كتأثر على الصحة الجسدية؟",
+    "context_question": "كيف تؤثر العنصرية على الصحة الجسدية؟",
+    "answer": "التعرض للعنصرية كيزيد من التوتر وكيأثر على الصحة الجسدية. يمكن يسبب مشاكل مثل ارتفاع ضغط الدم أو ضعف المناعة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تأثير العنصرية على الصحة الجسدية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ارتفاع ضغط الدم"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نتعاملو مع العنصرية والصدمات العرقية؟",
+    "context_question": "كيف نتعامل مع العنصرية والصدمات العرقية؟",
+    "answer": "طلب الدعم من الأصدقاء أو العائلة مهم. حاول تتحدث مع مختص فالصحة العقلية. مشاركة الأحاسيس كتساعد على التأقلم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "التعامل مع العنصرية والصدمات العرقية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "الصدمات العرقية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كيتم تشخيص الاكتئاب؟",
+    "context_question": "كيف يتم تشخيص الاكتئاب؟",
+    "answer": "تشخيص الاكتئاب كيتطلب تقييم شامل من طبيب مختص. غايهضرو معاك على مشاعرك وأفكارك. خاصهم يعرفو الأعراض وتأثيرها على حياتك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تشخيص الاكتئاب وأعراضه",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [
+        "الاكتئاب"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كيتم العلاج ديال الكآبة؟",
+    "context_question": "كيفاش كيتم علاج الاكتئاب؟",
+    "answer": "العلاج كيتضمن الأدوية المضادة للاكتئاب والعلاج النفسي. بعض المرات كيتطلب مزيج من الأدوية. التواصل مع الطبيب مهم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علاج الاكتئاب بالأدوية والعلاج النفسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي التوقعات ديال الناس لي كيعانيو من الاكتئاب؟",
+    "context_question": "شنو هي التوقعات ديال الناس لي كيعانيو من الاكتئاب؟",
+    "answer": "التوقعات كتختلف حسب الدعم والظروف. الاكتئاب حالة صعيبة ولكن يمكن علاجها. مع المساعدة المناسبة، كاين أمل كبير في التحسن.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "توقعات الناس من الأشخاص المكتئبين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "امتا كيحتاج الطفل تقييم للصحة العقلية؟",
+    "context_question": "امتا كيحتاج الطفل تقييم للصحة العقلية؟",
+    "answer": "الأطفال يمكن يحتاجو تقييم للصحة العقلية من بعد ما يلاحظو عليهم الوالدين أو المعلمين شي تغييرات. الطبيب هو اللي غادي يسولهم ويحدد واش خاصهم تقييم. هاد التقييم كيساعد على فهم الحالة النفسية ديال الطفل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "متى يحتاج الطفل تقييم للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كيخدم التنويم المغناطيسي؟",
+    "context_question": "كيفاش كيخدم التنويم المغناطيسي؟",
+    "answer": "التنويم المغناطيسي كيساعد الناس يدخلوا في حالة من الاسترخاء العميق، اللي كيسمح لهم يكتاشفوا أفكارهم ومشاعرهم. هو أكثر مساعدة للعلاج النفسي من أنه يكون علاج مستقل. كيعاون على فهم الألم أو المشاعر الصعبة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيف يعمل التنويم المغناطيسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي فوائد التنويم المغناطيسي؟",
+    "context_question": "شنو هي فوائد التنويم المغناطيسي؟",
+    "answer": "التنويم المغناطيسي كيعطي فوائد كثيرة، بحال تخفيف التوتر والقلق. كيساعد الناس على الوصول لحالة من الراحة العميقة. لكن خاص يكون عندك عقل مفتوح تجاه هاد العلاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "فوائد التنويم المغناطيسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش التنويم المغناطيسي خطير؟",
+    "context_question": "واش التنويم المغناطيسي خطير؟",
+    "answer": "التنويم المغناطيسي ماشي خطير، هو مجرد تقنية مساعدة. ماكيشملش التحكم في الدماغ، والأطباء مايمكنش يجبروا الناس يديروا شي حاجة مايبغيوهاش. الخطر الوحيد هو إمكانية خلق ذكريات خاطئة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "هل التنويم المغناطيسي خطير؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شكون لي كيدير التنويم المغناطيسي؟",
+    "context_question": "شكون لي كيدير التنويم المغناطيسي؟",
+    "answer": "التنويم المغناطيسي كيديروه مهنيين مختصين في الصحة العقلية، بحال الأطباء النفسيين أو المعالجين. هاد الناس عندهم تدريب خاص في تقنيات التنويم.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "من يقوم بالتنويم المغناطيسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش نقص في النعاس كيسبب أمراض عقلية؟",
+    "context_question": "واش نقص في النعاس كيسبب أمراض عقلية؟",
+    "answer": "نقص النعاس يقدر يسبب مشاكل كبيرة في الصحة العقلية، بحال الهلوسة والقلق. الناس اللي ماكيعسوش مزيان كيتعرضوا لمشاكل نفسية. الأطباء كيقولو أنه صعيب يعرفو واش نقص النعاس هو السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "هل نقص النوم يسبب أمراض عقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "نقص النعاس"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نتعاملو مع العزلة الاجتماعية؟",
+    "context_question": "كيفاش نتعاملو مع العزلة الاجتماعية؟",
+    "answer": "من المهم تعترف بالمشاعر ديالك وتطلب المساعدة من الأصدقاء أو المعالجين. حاول تبقى على اتصال مع الناس اللي كتحبهم. هادشي غادي يعاونك على تخفيف الإحساس بالعزلة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفية التعامل مع العزلة الاجتماعية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش الرياضة كاتعاون لحالتك العقلية؟",
+    "context_question": "كيفاش الرياضة كاتعاون لحالتك العقلية؟",
+    "answer": "الرياضة كتعزز الصحة العقلية حيث كتساعد على تخفيف الضغط وتحسين المزاج. كتحفز الجسم على إفراز مواد كيميائية كتساعد على الشعور بالراحة. ممارسة الرياضة بانتظام تقدر تحسن من الحالة النفسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "فوائد الرياضة للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاينين شي آثار سلبية دالرياضة على الصحة العقلية؟",
+    "context_question": "آثار سلبية للرياضة على الصحة العقلية",
+    "answer": "بزاف ديال الرياضة كتعطي فوائد، ولكن كاينين آثار سلبية بحال الضغط المفرط. التدريب المفرط يقدر يسبب التعب والإحساس بالضياع. خاص الناس يوازنوا بين الرياضة والراحة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "آثار سلبية للرياضة على الصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نمنعو مشاكل الصحة العقلية في بلاصتنا؟",
+    "context_question": "كيفية منع مشاكل الصحة العقلية",
+    "answer": "من الضروري تطلب المساعدة من مختصين إذا كنت كتعاني من مشاكل نفسية. المؤسسات كتقدم برامج مساعدة للعمال. العلاج كيتضمن الأدوية أو العلاج النفسي حسب الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "كيفية منع مشاكل الصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نتعاملو مع الحنين للدار؟",
+    "context_question": "كيفية التعامل مع الحنين للدار",
+    "answer": "حاول تبقى على اتصال مع الأصدقاء والعائلة، وشارك معهم مشاعرك. دير بيئة مريحة في بلاصتك الحالية، بحال الصور أو الحوايج اللي كتفكرك بالدار. هادشي غادي يعاونك على التأقلم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفية التعامل مع الحنين للدار",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو تأثير الروحية على الصحة العقلية؟",
+    "context_question": "تأثير الروحانية على الصحة العقلية",
+    "answer": "الروحانية كتأثر بشكل إيجابي على الصحة العقلية. كتساعد الناس على التعامل مع التوتر وتوفير إحساس بالسلام والأمل. من المهم استشارة مختص إذا كنت محتاج دعم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تأثير الروحانية على الصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي مخاطر قمع الغضب؟",
+    "context_question": "مخاطر قمع الغضب",
+    "answer": "قمع الغضب يمكن يسبب مشاكل صحية وعاطفية. كيزيد من الضغط العصبي ويأثر على العلاقات. من المهم التعبير عن المشاعر بطريقة صحية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "مخاطر قمع الغضب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضغط عصبي"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "إذا كنت كنحس بالانتحار، شنو خص ندير؟",
+    "context_question": "ما يجب فعله إذا كان هناك شعور بالانتحار",
+    "answer": "خاصك تهضر مع شي واحد يقدر يعاونك، بحال مختص في الصحة العقلية. ما تبقاش بوحدك، تواصل مع عائلتك أو أصدقائك. الدعم مهم فهاد اللحظات.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "ما يجب فعله إذا كان هناك شعور بالانتحار",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي مخاطر الاكتئاب غير المعالج؟",
+    "context_question": "مخاطر الاكتئاب غير المعالج",
+    "answer": "الاكتئاب غير المعالج يمكن يزيد من خطر الانتحار ويأثر على الأداء اليومي. كيزيد من مشاكل صحية أخرى بحال السكري وأمراض القلب. من الضروري البحث عن المساعدة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "مخاطر الاكتئاب غير المعالج",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الحالات نفسيا الأخرى لي ممكن تتعايش مع الاكتئاب؟",
+    "context_question": "الحالات النفسية الأخرى التي قد تتعايش مع الاكتئاب",
+    "answer": "من بين الحالات النفسية الأخرى اللي كترافق الاكتئاب كاين اضطرابات القلق واضطرابات استخدام المواد. هاد الحالات كتحتاج لعلاج مناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الحالات النفسية الأخرى التي قد تتعايش مع الاكتئاب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نلقى درس ديال التسيير لراسنا؟",
+    "context_question": "كيفية إيجاد دروس لإدارة الذات",
+    "answer": "يمكن لك تبحث على دورات للإدارة الذاتية عبر الإنترنت أو تسول مختصين في الصحة العقلية. كاينين مراكز مجتمعية كتقدم دورات مفيدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "كيفية إيجاد دروس لإدارة الذات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين اضطراب القلق العام في العائلة؟",
+    "context_question": "هل يوجد اضطراب القلق العام في العائلة",
+    "answer": "كاين احتمال أن العائلة يكون عندها تأثير على اضطراب القلق العام. العوامل الوراثية والبيئية كتكون مهمة فهاد السياق.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "هل يوجد اضطراب القلق العام في العائلة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي هجمات خوف مفاجئة، شنو السبب وكيفاش نعالجها؟",
+    "context_question": "هجمات الخوف المفاجئة",
+    "answer": "يمكن الضغط والقلق هما السبب. حاول تعرف على الضغوطات اللي كتعيشها وطلب الدعم إذا كنت محتاج. العلاج مع طبيب نفسي يمكن يساعدك بزاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "هجمات الخوف المفاجئة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "هجمات الخوف"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نوصل للدعم فهاد الضائقة المالية؟",
+    "context_question": "الضغط والقلق بسبب الضائقة المالية",
+    "answer": "تحدث مع الأصدقاء أو العائلة على مشاكلك. كاينين موارد ودعم متاحين لمساعدتك. حاول تبحث على برامج مساعدة مالية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "الضغط والقلق بسبب الضائقة المالية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الضغط",
+        "القلق"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي أفضل طريقة للتعامل مع الأطفال لي كيعانيو من اضطرابات القلق؟",
+    "context_question": "كيفاش نتعامل مع أطفال لي كيعانيو من اضطرابات القلق؟",
+    "answer": "العلاج المعرفي السلوكي والأدوية كيتعتبروا فعالين. من المهم اختيار العلاج المناسب حسب احتياجات الطفل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفاش نتعامل مع أطفال لي كيعانيو من اضطرابات القلق؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو اضطراب ما بعد الصدمة؟",
+    "context_question": "ما هو اضطراب ما بعد الصدمة؟",
+    "answer": "اضطراب ما بعد الصدمة هو حالة قلق كتجي من بعد أحداث مؤلمة، بحال الموت أو الحوادث. الناس اللي كيعيشو هاد الشي كيعانيو من مشاعر الخوف والحزن. إذا استمرت الأعراض، خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "ما هو اضطراب ما بعد الصدمة؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "قلق",
+        "خوف",
+        "حزن"
+      ],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاينين شي عوامل لي كتساعد فالتعامل مع الضغط؟",
+    "context_question": "ما هي العوامل التي تساعد في التعامل مع الضغط؟",
+    "answer": "كاين بزاف ديال الطرق للتعامل مع الضغط، بحال التأمل والنشاط البدني. التواصل مع الأصدقاء والعائلة كيعطي دعم نفسي. هادشي كيساعدك تحسن من حالتك.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "ما هي العوامل التي تساعد في التعامل مع الضغط؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نتعالجو من اضطراب الوسواس القهري؟",
+    "context_question": "كيف نتعالج من اضطراب الوسواس القهري؟",
+    "answer": "ماكاينش علاج واحد للوسواس القهري، ولكن العلاج النفسي كيساعد بزاف. خاصك تشاور مع طبيب مختص باش يحدد ليك الطريقة المناسبة. العلاج كيعلمك كيفاش تتحكم فالأفكار ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علاج الوسواس القهري",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "إمتا كايكون لمشكل متعلق بتعاطي المخدرات؟",
+    "context_question": "متى يكون هناك مشكل متعلق بتعاطي المخدرات؟",
+    "answer": "كيولي استعمال المخدرات مشكل منين كيبدا يأثر على حياتك بشكل سلبي. إذا لقيتي راسك كتعاني من هاد الشي، خاصك تطلب المساعدة. كاين بزاف ديال الأماكن اللي يمكن لك تمشي ليها.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "علامات إدمان المخدرات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نلقى مساعدة بخصوص مشكلة الكحول أو المخدرات؟",
+    "context_question": "كيف يمكننا الحصول على مساعدة بخصوص مشكلة الكحول أو المخدرات؟",
+    "answer": "طلب المساعدة هو خطوة مهمة. خاصك تقرب لشي واحد كتعرفو وتثق فيه، بحال صديق أو فرد من العائلة. المساعدة المهنية كتكون ضرورية للتغلب على هاد المشاكل.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "طلب المساعدة لإدمان الكحول والمخدرات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش خانعرف إلا كنت كانشرب بزاف؟",
+    "context_question": "كيف نعرف إذا كنا نشرب الكحول بكثرة؟",
+    "answer": "إذا كنت كتلقى راسك كتواجه صعوبة في التحكم في شرب الكحول، هادشي علامة. الإهمال فالمسؤوليات أو تأثير الشراب على حياتك اليومية كيدل على أنك كتشرب بزاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "علامات الإفراط في شرب الكحول",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش خانعرف إلا كانت عندي علاقة غير صحية مع الماكلة؟",
+    "context_question": "كيف نعرف إذا كانت لدينا علاقة غير صحية مع الأكل؟",
+    "answer": "إذا كنت كتفكر بزاف في الماكلة أو كتعاني من اضطرابات فالأكل، هادشي علامة على علاقة غير صحية. خاصك تشوف مختص فالصحة العقلية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "اضطرابات الأكل وعلاماتها",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كيأثر الدخان أو الشراب أو إساءة استخدام المخدرات على الصحة العقلية؟",
+    "context_question": "كيف يؤثر التدخين أو الشرب أو إساءة استخدام المخدرات على الصحة العقلية؟",
+    "answer": "المواد الكيميائية فالدخان والشراب كتأثر على الدماغ، وكتزيد من خطر الاكتئاب والقلق. الناس اللي عندهم مشاكل عقلية كيتعاطاو أكثر هاد المواد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تأثير المواد على الصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "اكتئاب",
+        "قلق"
+      ],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كبار السن كيأثرو على صحتي العقلية؟",
+    "context_question": "كيف يؤثر كبار السن على الصحة العقلية؟",
+    "answer": "مع تقدم العمر، كيتغير الجسم والدماغ، وهادشي كيمكن يأثر على الصحة العقلية. النساء كيعانيو أكثر من الرجال فهاد الجانب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تأثير التقدم في السن على الصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Mental Health"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كيأثر النشاط الجسدي على الصحة العقلية ديالي؟",
+    "context_question": "كيفاش النشاط البدني كيأثر على الصحة العقلية؟",
+    "answer": "النشاط البدني كيعزز المزاج وكيقلل من التوتر. كيساعدك تنعس مزيان ويقلل من أعراض الاكتئاب والقلق.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "فوائد النشاط البدني للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "اكتئاب",
+        "قلق"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كتأثر الصحة العقلية على الأحداث الصادمة أو السلبية ديال الطفولة؟",
+    "context_question": "كيفاش الأحداث الصادمة فالطفولة كتأثر على الصحة العقلية؟",
+    "answer": "الأحداث الصادمة فالطفولة كتزيد من خطر القلق والاكتئاب فالحياة. كيمكن تؤدي لاضطراب ما بعد الصدمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "تأثير الصدمات في الطفولة على الصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "قلق",
+        "اكتئاب"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "علاش الصحة العقلية ديال العيالات مهمة؟",
+    "context_question": "أهمية الصحة العقلية للأطفال",
+    "answer": "العيالات كيعانيو من اضطرابات عقلية مختلفة، بحال الاكتئاب والقلق. هادشي كيتطلب اهتمام خاص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "أهمية الصحة العقلية للأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "اكتئاب",
+        "قلق"
+      ],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "أنا كانحس براسي تالف.",
+    "context_question": "أنا كانحس براسي تالف.",
+    "answer": "ماشي مشكل تحس بهاد الطريقة. مهم أنك تتكلم مع شي واحد. أنا هنا باش نسمعك وندعمك.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Mental Health",
+    "article_title": "التعامل مع الشعور بالتلف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نرجع لحافز ديالي ونلقا هدف؟",
+    "context_question": "كيفاش نرجع للحافز والأهداف؟",
+    "answer": "قسم المهام ديالك لخطوات صغيرة وركز على الأهداف اللي عندها معنى. هادشي غادي يساعدك ترجع للحافز.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "استعادة الحافز والأهداف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش ندير شي أهداف ملموسة بلا ما نحس بالارتباك؟",
+    "context_question": "كيفاش ندير أهداف ملموسة بدون الشعور بالارتباك؟",
+    "answer": "بدا بأهداف صغيرة وقابلة للتحقيق. حدد الأولويات وركز على الأهداف المهمة لي عندها معنى.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "وضع أهداف ملموسة بدون ارتباك",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الموارد أو مجموعات الدعم لي نقدر نتواصل بها؟",
+    "context_question": "أي موارد ومجموعات دعم متوفرة؟",
+    "answer": "كاين بزاف ديال مجموعات الدعم المحلية والافتراضية. هاد المجموعات كتساعدك تشارك التجارب وتلقى الدعم.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "موارد ومجموعات الدعم للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاينين شي كتب ولا تطبيقات اللي تنصحني بها؟",
+    "context_question": "أي كتب وتطبيقات مفيدة للصحة العقلية؟",
+    "answer": "كاين بزاف ديال الكتب والتطبيقات اللي كتساعدك تحسن صحتك العقلية. من بينها كتاب 'القوة دابا' لي كيعلمك كيفاش تعيش فالحاضر.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Mental Health",
+    "article_title": "كتب وتطبيقات مفيدة للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "أنا خايف من وصمة الصحة العقلية. كيفاش نقدر ندير الحكم المجتمعي؟",
+    "context_question": "كيفاش نتعامل مع وصمة المجتمع للصحة العقلية؟",
+    "answer": "مهم أنك تعلم راسك على الصحة العقلية وتشارك مع الناس اللي كيدعموك. المعرفة كتعطيك الثقة باش تواجه الحكم المجتمعي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفاش نتعامل مع وصمة المجتمع للصحة العقلية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نبني علاقات مع الناس ونحارب الوحدة؟",
+    "context_question": "كيفاش نبني علاقات اجتماعية وندير الوحدة؟",
+    "answer": "يمكن تنضم لمجموعات اجتماعية أو تتطوع. هادشي غادي يساعدك تلاقى مع ناس عندهم نفس الاهتمامات. حاول تحضر فعاليات محلية وتكون منفتح على التعارف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Mental Health",
+    "article_title": "كيفاش نبني علاقات اجتماعية وندير الوحدة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الصحة العقلية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  }
+]

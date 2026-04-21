@@ -1,0 +1,2971 @@
+[
+  {
+    "question": "عندي مشكل فالنوم وكنحس بالتعب بعد ما سكرنا على الدخان.",
+    "context_question": "مشكل فالنوم وتعب بعد ترك التدخين",
+    "answer": "خاصك تدير تحليل ديال الدم وتزور طبيب مختص فالأمراض الصدرية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "مشكل النوم والتعب بعد ترك التدخين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "مشكل فالنوم",
+        "التعب"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو علامات تسد الرئة؟",
+    "context_question": "علامات تسد الرئة",
+    "answer": "علامات تسد الرئة كتشمل الكحة مع البلغم، الشحار فالصدر، وضيق التنفس خصوصا مع المجهود.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علامات تسد الرئة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الكحة",
+        "البلغم",
+        "الضيق في التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "زوجتي كتعاني من كحة مستمرة ووجع تحت الثدي الأيسر.",
+    "context_question": "كحة مستمرة وألم تحت الثدي الأيسر",
+    "answer": "خاصها تزور طبيب الرئة وتدير صورة راديو للصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "كحة مستمرة وألم تحت الثدي الأيسر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة مستمرة",
+        "وجع تحت الثدي الأيسر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي تورم فالوجه لما نسجد، واش هاد الشي بسبب العروق؟",
+    "context_question": "تورم الوجه عند السجود",
+    "answer": "التورم كيكون بسبب تدفق الدم للوجه، وهادشي كيسبب احتقان.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Respiratory diseases",
+    "article_title": "تورم الوجه عند السجود",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تورم الوجه"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ولدي عندو التهاب فالشعب الهوائية، كيفاش نعاونوه؟",
+    "context_question": "التهاب في الشعب الهوائية",
+    "answer": "كاين علاجات كتساعد على الإقلاع عن التدخين، بحال الباتشات أو العلكة اللي فيها النيكوتين.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التهاب الشعب الهوائية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب فالشعب الهوائية"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي تنميل فعضلة الفخذ وألم تحت الظهر.",
+    "context_question": "تنميل في عضلة الفخذ وألم تحت الظهر",
+    "answer": "خاصك تزور طبيب الجراحة العصبية، لأنه ممكن يكون ضغط على العصب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Neurological surgery",
+    "article_title": "تنميل وألم في عضلة الفخذ والظهر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تنميل",
+        "ألم تحت الظهر"
+      ],
+      "medical_field": [
+        "الجراحة العصبية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "والدي كيشكي من وجع فالعضلات وكيحس بتنميل.",
+    "context_question": "وجع في العضلات وتنميل",
+    "answer": "خاصه يمشي لدكتور الباطنية باش يشوف الحالة ويعرف السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Internal medicine",
+    "article_title": "وجع في العضلات والتنميل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالعضلات",
+        "تنميل"
+      ],
+      "medical_field": [
+        "الباطنية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة مع بلغم والتهاب للوزات، شنو ندير؟",
+    "context_question": "كحة مع بلغم والتهاب اللوزات",
+    "answer": "التهاب اللوزات كيتعالج بالبنسلين، وإذا كانت الكحة مع بلغم استعمل مقشع.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "كحة مع بلغم والتهاب اللوزات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة مع بلغم",
+        "التهاب للوزات"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي سرطان الرئة، واش كاين دوا للسعال؟",
+    "context_question": "سرطان الرئة مع سعال",
+    "answer": "علاج السرطان كيتحدد حسب النوع والمرحلة، والسعال كيتعالج بالكودوين.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Oncology",
+    "article_title": "سرطان الرئة والسعال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "السعال"
+      ],
+      "medical_field": [
+        "الأورام"
+      ],
+      "disease": [
+        "سرطان الرئة"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي آسمة، واش كاين علاج يخليني نتخلص منها؟",
+    "context_question": "آسمة",
+    "answer": "ماكاينش علاج سريع، ولكن خاصك تستشيري طبيب مختص لتحديد المسببات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الربو",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "آسمة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالقلب مع ألم فالصدر. شنو خاصني ندير؟",
+    "context_question": "وجع فالقلب وألم فالصدر",
+    "answer": "من الأفضل تمشي للطبيب باش يدير لك الفحوصات. الألم ممكن يكون بسبب مشاكل صحية أخرى.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "وجع القلب وألم الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالقلب",
+        "ألم فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي تحسس قصبي وكنستعمل بخاخ. واش فيه تأثيرات؟",
+    "context_question": "تحسس قصبي وكنستعمل بخاخ",
+    "answer": "البخاخ مهم بزاف لحماية من نوبات الربو. خاصك تدير مضمضة للفم بعد الاستعمال.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تحسس قصبي وعلاج البخاخ",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الربو وكنعاني من ألم قوي فالرئة. شنو ندير؟",
+    "context_question": "الربو وألم قوي فالرئة",
+    "answer": "خاصك تمشي للطبيب وتستمر فالعلاج. الربو يحتاج متابعة دورية.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "الربو وألم قوي في الرئة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ألم فالرئة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب فالشعب الهوائية وكنستعمل بخاخ. شنو خاصني ندير؟",
+    "context_question": "التهاب فالشعب الهوائية وكنستعمل بخاخ",
+    "answer": "خاصك تمشي لطبيب الصدرية باش يعرف السبب. العلاج مهم لتفادي تفاقم الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "التهاب الشعب الهوائية وعلاج البخاخ",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عمي عندو ارتفاع فاليوريك آسيد وكيعاني من حازوقة. شنو ندير؟",
+    "context_question": "ارتفاع فاليوريك آسيد وحازوقة",
+    "answer": "خاصك تشوف طبيب إذا استمرت الحازوقة. شرب الماء وتجنب الأكلات الغازية ممكن يساعد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "ارتفاع اليوريك أسيد والحازوقة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حازوقة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالنفس مع البرد، وكنلعب كرة القدم وماكنقدرش نجري مزيان.",
+    "context_question": "ضيق النفس مع البرد وصعوبة في الجري",
+    "answer": "خاصك تراقبي الربو وتاخدي الدوا بانتظام، وخصوصا قبل ما تبدي الرياضة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس مع البرد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق النفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الربو منذ ٥ سنين، واش كاين علاج نهائي؟",
+    "context_question": "الربو منذ ٥ سنين",
+    "answer": "الربو مرض مزمن وماعندوش علاج نهائي، ولكن بالأدوية الوقائية والعلاجية تقدر تخفف النوبات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الربو المزمن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالنفس وقت النوم وفتق أربي، شنو ندير؟",
+    "context_question": "ضيق النفس وقت النوم وفتق أربي",
+    "answer": "خاصك تشوف طبيب لتقييم حالتك ومعرفة السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس وفتق أربي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق النفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "بنتي عندها ربو التحسسي، واش نقدر نربي حيوانات فالدار؟",
+    "context_question": "ربو التحسسي عند البنت",
+    "answer": "ممنوع تربية الحيوانات، خصوصا القطط والكلاب.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Respiratory diseases",
+    "article_title": "تجنب الحيوانات عند الربو التحسسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "زوجي عندو ضيق فالنفس وكحة، شنو ندير؟",
+    "context_question": "ضيق النفس وكحة",
+    "answer": "خاصك تشوفي طبيب، يمكن يكون عندو أزمة ربو.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس والسعال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق النفس",
+        "كحة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي صعوبة فالتنفس، واش نحتاج نمشي لدكتور؟",
+    "context_question": "عندي صعوبة فالتنفس",
+    "answer": "يبدو عندك مشكل فالتنفس. من الأفضل تشوف الدكتور باش تتأكد من الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم مشاكل التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي قولون عصبي وكنحس بضيق فالتنفس، شنو السبب؟",
+    "context_question": "عندي قولون عصبي وكنحس بضيق فالتنفس",
+    "answer": "ممكن يكون عندك مشكل فالتنفس بسبب التوتر. خاصك تشوف الطبيب باش تتأكدي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس بسبب القولون العصبي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نعالج مريض عندو حمى مع الأمراض التنفسية؟",
+    "context_question": "مريض عندو حمى مع الأمراض التنفسية",
+    "answer": "خاصك تبحث على السبب وضروري تشوف الطبيب. ممكن تستعمل خافضات الحرارة ولكن تحت إشراف الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الحمى مع الأمراض التنفسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حمى"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي نغزات فالرئة والكلية، شنو ندير؟",
+    "context_question": "عندي نغزات فالرئة والكلية",
+    "answer": "هاد النغزات غالبا ما كتكونش خطيرة. خاصك تراقبي الأعراض وإذا استمرت، زوري الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "متابعة نغزات الرئة والكلى",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "نغزات"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من صعوبة فالتنفس وحرقة فصدري، شنو ندير؟",
+    "context_question": "كنعاني من صعوبة فالتنفس وحرقة فصدري",
+    "answer": "من الأفضل تزوري طبيب القلب. هاد الأعراض تحتاج تقييم دقيق.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص صعوبة التنفس وحرقة الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صعوبة فالتنفس",
+        "حرقة فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "والدي مصاب بالسرطان وكيعاني من إسهال، شنو ندير؟",
+    "context_question": "والدي مصاب بالسرطان وكيعاني من إسهال",
+    "answer": "خاصه يزور الطبيب باش يعرف السبب ويعطيه العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج إسهال مرضى السرطان",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "إسهال"
+      ],
+      "medical_field": [
+        "الأورام"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ربو، واش نقدر ناخد بروتين؟",
+    "context_question": "عندي ربو",
+    "answer": "يمكن تاخدي بروتين ولكن خاصك تراقبي أي علامات تحسس. استشيري الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الربو والحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ربو"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنحس بضيق فالنفس وكنعاني من ضعف عام، شنو ندير؟",
+    "context_question": "كنحس بضيق فالنفس وكنعاني من ضعف عام",
+    "answer": "من الأحسن تشوفي الطبيب، ممكن يكون عندك مشكل فالصدر أو نقص فالدم.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم ضيق التنفس والضعف العام",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالنفس",
+        "ضعف عام"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من حرقة فالقلب وجفاف، شنو ندير؟",
+    "context_question": "كنعاني من حرقة فالقلب وجفاف",
+    "answer": "هاد الأعراض ممكن تكون جانبية للدوا. من الأفضل تستشيري الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج حرقة القلب والجفاف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حرقة فالقلب",
+        "جفاف"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش نقدر نستعمل جهاز البخار ٤ أيام متتالية لعلاج المريضة عندها ٣٣ سنة وكتعاني من الرطوبة؟",
+    "context_question": "المريضة عندها ٣٣ سنة وكتعاني من الرطوبة",
+    "answer": "الأفضل تستشيري طبيب مختص قبل ما تستعملي جهاز البخار. العلاج كيعتمد على السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص الرطوبة عند المرأة",
+    "entities": {
+      "age": [
+        "33"
+      ],
+      "medicament": [],
+      "sympt": [
+        "الرطوبة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالصدر، شنو ندير؟",
+    "context_question": "عندي وجع فالصدر",
+    "answer": "خاصك تستشيري طبيبك. ممكن تحتاجي صورة فوق صوتية للقلب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "وجع فالصدر وصورة فوق صوتية للقلب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ماما كانت كتعاني من كورونا، شنو ندير دابا؟",
+    "context_question": "ماما كانت كتعاني من كورونا",
+    "answer": "خاصها تدير فحص تنفسي وتتأكد من عدم وجود مخلفات كورونا.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "فحص تنفسي وتحليل كورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي سرعة ترسب الدم، شنو ندير؟",
+    "context_question": "عندي سرعة ترسب الدم",
+    "answer": "خاصك تزوري طبيبك. ممكن يكون عندك التهاب فالغدد اللمفاوية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "سرعة ترسب الدم والتهاب الغدد اللمفاوية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "بعدما وقفت البخاخ، عندي دوخة وضيق فالصدر، شنو ندير؟",
+    "context_question": "عندي دوخة وضيق فالصدر بعد وقف البخاخ",
+    "answer": "خاصك تمشي للطبيب باش يبدل ليك البخاخ.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تبديل البخاخ عند ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "دوخة",
+        "ضيق فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق تنفس بزاف، شنو ندير؟",
+    "context_question": "عندي ضيق تنفس بزاف",
+    "answer": "خاصك تمشي للطبيب وتدير تحاليل باش تتأكدي من السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تحاليل لتحديد سبب ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق التنفس، شنو ندير؟",
+    "context_question": "كنعاني من ضيق التنفس",
+    "answer": "خاصك تمشي للطبيب، هاد المشكل ممكن يكون عنده تأثيرات على القلب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "مشاكل القلب وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب فالشعب الهوائية، شنو ندير؟",
+    "context_question": "عندي التهاب فالشعب الهوائية",
+    "answer": "خاصك تمشي للطبيب وتاخدي الدوا المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التهاب الشعب الهوائية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وكأني مكتومة، ماقدرتش ننام.",
+    "context_question": "عندي ضيق فالتنفس وكأني مكتومة، ماقدرتش ننام",
+    "answer": "خاصك تمشي تفحصي مستوى الأوكسيجين وتديري غازات فالدم. ممكن يكون عندك مشكل في الرئة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "فحص مستوى الأوكسيجين وغازات الدم عند ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس",
+        "كتمة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [
+        "غازات الدم",
+        "مستوى الأوكسيجين"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالصدر وضيق فالتنفس، كيفاش ندير؟",
+    "context_question": "عندي وجع فالصدر وضيق فالتنفس",
+    "answer": "الأحسن تمشي لدكتور الرئة باش يشوفلك الحالة. خاصك تقييم شامل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم شامل لوجع الصدر وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس والم فالصدر، شنو الحل؟",
+    "context_question": "عندي ضيق فالتنفس والم فالصدر",
+    "answer": "خاصك تشوفي طبيب لتقييم حالتك. ممكن تكون عندك أمراض متعددة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم متعدد الأمراض عند ضيق التنفس والألم بالصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس",
+        "الم فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة قوية وضيق فالتنفس، واش خاصني نمشي عند الطبيب؟",
+    "context_question": "كحة قوية وضيق فالتنفس",
+    "answer": "خاصك تمشي للطبيب، هادشي ممكن يكون خطير على صحتك.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم طبي لكحة قوية وضيق تنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وكنعاني من حساسية، واش خاصني نمشي عند الطبيب؟",
+    "context_question": "ضيق فالتنفس وحساسية",
+    "answer": "خاصك تمشي عند طبيب الحساسية، يمكن يحتاجو يديرو لك فحوصات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "فحوصات الحساسية عند ضيق التنفس وحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وكنعاني من الربو، واش خاصني نكمل الدوا؟",
+    "context_question": "ضيق فالتنفس وربو",
+    "answer": "خاصك تستشيري طبيبك، يمكن يحتاجو يغيرو لك الدوا حسب الحالة ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تغيير دواء الربو عند ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق فالتنفس وعملت راديو للصدر، الطبيب قال عندي التهاب قصبات.",
+    "context_question": "ضيق فالتنفس والتهاب قصبات",
+    "answer": "الصورة ماشي كاملة. التهاب القصبات ممكن يكون بسبب فيروس أو ربو. خاصك تقيس التنفس وتستاشر طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "قياس التنفس وتقييم طبي لالتهاب القصبات وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الدرن الرئوي، شفيت من العلاج ولكن كاين عندي تعب.",
+    "context_question": "الدرن الرئوي وتعب",
+    "answer": "التوقف عن الدواء كايكون بعد التأكد من سلبية التحاليل. الأرق والتعب كايختفيو عادة بعد أقل من شهر من العلاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الدرن الرئوي والتعب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تعب"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من كحة جافة وصعوبة فالتنفس، الطبيب قال عندي حساسية.",
+    "context_question": "كحة جافة وصعوبة فالتنفس",
+    "answer": "غالبا عندك ارتداد فالمعدة للبلعوم. خاصك تاخد الدوا وتأكد من سلامة الكبد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الكحة الجافة والتنفس الصعب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة جافة",
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالنفس وكحة مع دم وصعوبة فالتنفس.",
+    "context_question": "ضيق فالنفس وكحة مع دم",
+    "answer": "خاصك تستاشر طبيب، لأن الأعراض كتشير للربو. لازم تقيس التنفس.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص الربو من خلال ضيق التنفس والكحة مع دم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالنفس",
+        "كحة مع دم"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ربو وكنستعمل بخاخات، ولكن كنحس بالرجفان ليلا.",
+    "context_question": "ربو وشعور بالرجفان",
+    "answer": "بعد استعمال البخاخات، خاصك تشربي ماء وتغسلي فمك. استشيري طبيبك بخصوص نوع البخاخات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الربو والرجفان بعد استخدام البخاخات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "رجفان"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ماما عندها تليف فالرئة، كاتحتاج الأكسجين.",
+    "context_question": "تليف فالرئة وحاجة للأكسجين",
+    "answer": "التليف الرئوي كايخلق مشاكل فالتنفس. لازم تراقبي مستوى الأكسجين.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "متابعة تليف الرئة والحاجة للأكسجين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالصدر وكنعاني من غازات فالبطن.",
+    "context_question": "حساسية فالصدر وغازات فالبطن",
+    "answer": "هادشي ماشي عادي. خاصك تاخدي دوا باش ما تتحولش العصبية لمرض نفسي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الحساسية الصدرية والغازات البطنية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية فالصدر",
+        "غازات فالبطن"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالأذنين والغثيان وصعوبة فالتنفس.",
+    "context_question": "مشكل فالأذنين والغثيان وصعوبة فالتنفس",
+    "answer": "خاصك تمشي لدكتور مختص فالأمراض التنفسية. التحاليل السالبة ما تعنيش عدم الإصابة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم مشاكل الأذن والغثيان وصعوبة التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "غثيان",
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق فالنفس وألم فالصدر.",
+    "context_question": "ضيق فالنفس وألم فالصدر",
+    "answer": "يمكن تكون عندك حساسية أو التهاب. خاصك تشوف طبيب أمراض الصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس والألم الصدري",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالنفس",
+        "ألم فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة وضيق فالتنفس بعد ما خديت اللقاح.",
+    "context_question": "كحة وضيق فالتنفس بعد اللقاح",
+    "answer": "تأجلي الجرعة الثانية وراجعي طبيب الصدر. خاص تقييم دقيق.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الكحة وضيق التنفس بعد اللقاح",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنحس بضيق فالنفس بعد ما كناخد نفس عميق.",
+    "context_question": "ضيق فالنفس بعد نفس عميق",
+    "answer": "خاصك تمشي لدكتور باش يشوف حالتك. يمكن تكون عندك مشاكل فالصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم ضيق التنفس بعد النفس العميق",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ربو وحساسية، واش كاين علاج؟",
+    "context_question": "ربو وحساسية",
+    "answer": "خاصك تدير اختبار الجلد وتحدد سبب الحساسية. العلاج كيتطلب متابعة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الربو والحساسية بالاختبارات والمتابعة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالتنفس بعد ما عملت راديو.",
+    "context_question": "مشكل فالتنفس بعد راديو",
+    "answer": "خاصك تراجع طبيب مختص. يمكن تحتاج فحص إضافي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم مشاكل التنفس بعد الإشعاع",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "مشكل فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وكحة مع بلغم أبيض، خصوصا فالنوم.",
+    "context_question": "ضيق التنفس وكحة مع بلغم أبيض، خصوصا فالنوم",
+    "answer": "خاصك تشوف طبيب باش يحدد الحالة. يمكن تكون عندك حساسية أو مشكل آخر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس والكحة مع البلغم الأبيض",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس",
+        "كحة",
+        "بلغم أبيض"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من كسل وتعب واضطرابات فالمعدة، وكنحس بالتعب بسرعة.",
+    "context_question": "كسل وتعب واضطرابات فالمعدة، وتعب بسرعة",
+    "answer": "السيمات ممكن تكون مرتبطة بكورونا. خاصك تزور طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم التعب والاضطرابات الهضمية بسبب كوفيد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كسل",
+        "تعب",
+        "اضطرابات فالمعدة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ماما عندها بقع فالرئة مع حرارة ووجع تحت الرئة. واش المكيف هو السبب؟",
+    "context_question": "بقع فالرئة مع حرارة ووجع تحت الرئة",
+    "answer": "من الأحسن تزوري طبيب ديال الصدر باش يشوف الحالة. الله يشافيها.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص البقع الرئوية مع الحمى والألم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حرارة",
+        "وجع تحت الرئة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي صعوبة فالتنفس وكنحتاج نفس عميق.",
+    "context_question": "صعوبة فالتنفس وحاجة لنفس عميق",
+    "answer": "خاصك تشوف طبيب مختص فالحساسية والربو. يمكن يكون عندك مشكل فالتنفس.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة صعوبة التنفس والحاجة للنفس العميق",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب فقصبة الهوائية وكحة مع دم خفيف.",
+    "context_question": "التهاب فقصبة الهوائية وكحة مع دم خفيف",
+    "answer": "خاصك تقييم من طبيب الأمراض الصدرية. السعال المستمر يحتاج تشخيص دقيق.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التهاب القصبات والسعال بالدم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب فقصبة الهوائية",
+        "كحة مع دم خفيف"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ربو وكنستعمل بخاخ. واش كاين مشكل مع اللقاح؟",
+    "context_question": "عندي ربو وكنستعمل بخاخ، سؤال عن اللقاح",
+    "answer": "خاصك تشوف طبيب الربو باش يقيم اللقاح المناسب ليك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "لقاح الربو وكيفية استخدامه",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق فالتنفس وظهرت لي أعراض أخرى.",
+    "context_question": "ضيق فالتنفس مع أعراض أخرى",
+    "answer": "من الأحسن تزور طبيب الربو باش يشوفلك السبب. الله يشافي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص أسباب ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ماما عندها أزمات ربو متكررة. واش كاين دوا يمنعها؟",
+    "context_question": "أزمات ربو متكررة عند الأم",
+    "answer": "خاصك تزوري طبيب مختص فالحساسية والربو. العلاج متوفر وكيعطي نتائج.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج أزمات الربو عند الأمهات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "أزمات ربو"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة قوية مع بلغم وألم فالصدر. شنو ندير؟",
+    "context_question": "كحة قوية مع بلغم وألم فالصدر",
+    "answer": "خاصك تراجع طبيب باش يدير لك الفحوصات اللازمة. يمكن تحتاج مضاد حيوي.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج السعال الشديد والآلام الصدرية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة قوية",
+        "بلغم",
+        "ألم فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من كحة وتقيؤ وضيق فالتنفس.",
+    "context_question": "كحة وتقيؤ وضيق فالتنفس",
+    "answer": "من الأحسن تزور طبيب الصدرية. خاصك تقييم دقيق للحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم السعال والقيء وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "تقيؤ",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة مش حادة مع تعب. واش خاصني نمشي للطبيب؟",
+    "context_question": "كحة غير حادة مع تعب",
+    "answer": "إذا استمرت الكحة أكثر من 14 يوم، خاصك تمشي للطبيب. يمكن يكون عندك مشكل صحي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "متى يجب استشارة الطبيب للسعال المزمن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "تعب"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كتمة وصعوبة فالتنفس، خاصني نمشي لدكتور؟",
+    "context_question": "كتمة وصعوبة فالتنفس",
+    "answer": "خاصك تمشي لدكتور الصدرية باش يدير لك فحص دقيق. يمكن يكون عندك تحسس أو شي حاجة أخرى. العلاج كيعتمد على السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص أسباب الضيق والكتمة التنفسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كتمة",
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كتمة فالصدر وصعوبة فالتنفس بعد استعمال مادة كيميائية. واش كاين سبب؟",
+    "context_question": "كتمة فالصدر وصعوبة فالتنفس بعد استعمال مادة كيميائية",
+    "answer": "يمكن يكون عندك رد فعل تحسسي. خاصك تمشي لدكتور باش يقيم الحالة ديالك. من الأفضل تبعد على المواد الكيميائية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "التعامل مع الضيق التنفسي بعد التعرض للمواد الكيميائية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كتمة فالصدر",
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وحرارة، شنو ندير؟",
+    "context_question": "ضيق فالتنفس وحرارة",
+    "answer": "خاصك تدير فحوصات باش تتأكد من السبب. يمكن يكون عندك نقص فشي حاجة أو التهاب. من الأفضل تستاشر مع طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تحديد سبب ضيق التنفس والحمى",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس",
+        "حرارة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "أبويا عندو كورونا وكيعاني من كحة قوية، واش ممكن يزيد التلف؟",
+    "context_question": "أبويا عندو كورونا وكيعاني من كحة قوية",
+    "answer": "لازم يتبع تعليمات الطبيب ويستعمل الأدوية الموصوفة. الدعم النفسي والسوائل مهمين. نتمنى ليه الشفاء العاجل.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج السعال الشديد عند مرضى كورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة قوية"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [
+        "كورونا"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالصدر وضيق فالتنفس، شنو ندير؟",
+    "context_question": "عندي حساسية فالصدر وضيق فالتنفس",
+    "answer": "لازم تدير فحوصات للغدة وتحاليل أخرى. بعض الأدوية كيمكن تسبب خفقان. استاشر مع طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم حساسية الصدر وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية فالصدر",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس، واش خاصني نمشي لدكتور؟",
+    "context_question": "عندي ضيق فالتنفس",
+    "answer": "نعم، خاصك تمشي لدكتور الرئة. يمكن يكون عندك شي مشكل خاص. الفحص الطبي مهم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص أسباب ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واحد من العائلة عندو كورونا، واش كاين علاج؟",
+    "context_question": "واحد من العائلة عندو كورونا",
+    "answer": "العلاج كيعتمد على الحالة. خاصه يتبع تعليمات الطبيب ويشرب السوائل. نتمنى ليه الشفاء.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج مرضى كورونا في العائلة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كورونا"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [
+        "كورونا"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالنفس، شنو ندير؟",
+    "context_question": "عندي ضيق فالنفس",
+    "answer": "خاصك تمشي عند الطبيب باش يشوف الحالة ديالك. يمكن يكون عندك مشكل فالرئة أو الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص أسباب ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالتنفس وكنحس بالانخناق، شنو ندير؟",
+    "context_question": "عندي مشكل فالتنفس وكنحس بالانخناق",
+    "answer": "يمكن يكون عندك انقطاع التنفس أثناء النوم. خاصك تشوف طبيب باش يدير لك تشخيص دقيق.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج انقطاع التنفس أثناء النوم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الانخناق"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي سعال دم وصوت صفير فالرئة، شنو ندير؟",
+    "context_question": "عندي سعال دم وصوت صفير فالرئة",
+    "answer": "خاصك تمشي عند الطبيب وتدير أشعة للصدر. هاد الأعراض خاصها اهتمام فوري.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص السعال مع صفير الرئة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سعال دم",
+        "صوت صفير فالرئة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "والدي كيعاني من سعال قوي بعد استنشاق الكلور، شنو ندير؟",
+    "context_question": "والدي كيعاني من سعال قوي بعد استنشاق الكلور",
+    "answer": "خاصك تهوي المكان وتخلي الوالد يرتاح. إذا استمر السعال، خاصه يمشي للطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج السعال بعد استنشاق الكلور",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سعال قوي"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الربو وكنعاني من الحساسية، شنو ندير؟",
+    "context_question": "عندي الربو وكنعاني من الحساسية",
+    "answer": "خاصك تتابع مع طبيب الرئة. غادي يقترح عليك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الربو والحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الربو",
+        "حساسية"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ولد كيعاني من ربو، كيفاش نقدر نساعدو؟",
+    "context_question": "عندي ولد كيعاني من ربو",
+    "answer": "خاصك تزور طبيب الصدرية. غادي يقيم الحالة ويعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ربو الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ربو"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين عندك مشكل فالتنفس بعد كورونا؟",
+    "context_question": "مشكل فالتنفس بعد كورونا",
+    "answer": "خاصك تشوف طبيب مختص فالصدرية. يمكن يكون عندك نقص فشي حاجة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج مشاكل التنفس بعد كورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "مشكل فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي شحالة فالصدر وقت كنتنفس، وكتزيد من النوم.",
+    "context_question": "شحالة فالصدر وزيادة النوم",
+    "answer": "خاصك تشوف طبيب الأذنية. يمكن يكون عندك مشكل فالأذن.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص مشاكل الأذن والتنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "شحالة فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كان عندي وجع فالصدر بعد نزلة برد، وكنشم ريحة غريبة.",
+    "context_question": "وجع فالصدر بعد نزلة برد وشم ريحة غريبة",
+    "answer": "يمكن يكون عندك كورونا، خاصك تشوف طبيب أذنية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص كورونا عند الصدر والرائحة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شربت دوا فيه كورتيزون، شنو ندير دابا؟",
+    "context_question": "شرب دواء فيه كورتيزون",
+    "answer": "ما تاخدش كورتيزون بلا استشارة طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "أضرار استخدام الكورتيزون بدون استشارة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي سعال مستمر، وشربت دوا ومضاد حيوي ومازال السعال موجود.",
+    "context_question": "سعال مستمر رغم تناول دواء ومضاد حيوي",
+    "answer": "خاصك تشوف طبيب باش يشوف الحالة. يمكن يكون عندك الربو.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج السعال المستمر رغم الأدوية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سعال"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وكنعاني من الربو.",
+    "context_question": "ضيق فالتنفس وربو",
+    "answer": "خاصك تشوف طبيب مختص فالصدر. العلاج كيتطلب فحوصات دقيقة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس والربو",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي خدران ووخز فنصف جسدي، وكنعاني من الربو.",
+    "context_question": "خدران وأوجاع نصفية مع ربو",
+    "answer": "الخدران يمكن يكون عندو أسباب كثيرة. خاصك تدير فحص عصبي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص الخدران والأوجاع النصفية مع الربو",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "خدران",
+        "وخز"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق التنفس من بزاف ديال السنين، شنو ندير؟",
+    "context_question": "ضيق التنفس مزمن",
+    "answer": "خاصك تزور طبيب مختص فالصدر. يمكن تحتاج فحوصات إضافية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس المزمن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق التنفس لفترات طويلة بلا أسباب.",
+    "context_question": "ضيق التنفس بدون أسباب واضحة",
+    "answer": "يمكن تكون حساسية أو أنيميا. خاصك تدير تحاليل وتزور طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس بدون أسباب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق تنفس وسعال مع البلغم ليا ١٠ شهور.",
+    "context_question": "ضيق تنفس وسعال مع بلغم مزمن",
+    "answer": "يمكن يكون عندك حساسية فالصدر. خاصك علاج مع طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس والسعال المزمن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق تنفس",
+        "سعال مع البلغم"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة شديدة وضيقة فالتنفس، شنو ندير؟",
+    "context_question": "كحة شديدة وضيقة فالتنفس",
+    "answer": "يمكنك تستعملي شراب الكافوسيد، ولكن خاصك تمشي عند الطبيب إذا ما تحسنتيش.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج السعال والضيق التنفسي",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "شراب الكافوسيد"
+      ],
+      "sympt": [
+        "كحة شديدة",
+        "ضيقة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالتنفس، شنو ندير؟",
+    "context_question": "مشكل فالتنفس",
+    "answer": "خاصك تمشي عند طبيب الأنف والأذن والحنجرة. هو اللي يقدر يساعدك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج مشاكل التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس، شنو ندير؟",
+    "context_question": "ضيق فالتنفس",
+    "answer": "خاصك تراقبي وظيفة الرئتين. ممكن تحتاجي فحص عند طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيقة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ربو تحسسي، واش كاين علاج؟",
+    "context_question": "ربو تحسسي",
+    "answer": "اللقاح ما يمنعش الربو، ولكن خاصك متابعة مع الطبيب. هو اللي يقدر يحدد العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الربو التحسسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ربو تحسسي"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب فالقصبة الهوائية، شنو ندير؟",
+    "context_question": "التهاب فالقصبة الهوائية",
+    "answer": "خاصك تمشي عند طبيب الأمراض الصدرية. هو اللي يقدر يعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التهاب القصبات الهوائية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب القصبة الهوائية"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة مع بلغم، شنو ندير؟",
+    "context_question": "كحة مع بلغم",
+    "answer": "خاصك تمشي عند طبيب الصدر باش يشوف حالتك. العلاج ضروري.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج السعال مع البلغم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "بلغم"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي كحة مع بلغم، واش هاد البلغم خطير؟",
+    "context_question": "كحة مع بلغم",
+    "answer": "خاصك تمشي عند الطبيب باش يشوفك. البلغم يحتاج تقييم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم السعال مع البلغم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "بلغم"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ربو، واش كاين علاج لي مناسب؟",
+    "context_question": "ربو",
+    "answer": "ممكن تحتاجي دوا موسع للشعب الهوائية. خاصك متابعة مع الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الربو",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "دوا موسع للشعب الهوائية"
+      ],
+      "sympt": [
+        "ربو"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنحس بحالة دافية فجسدي وكحت شوية، وعملت تحليل دم وطلعت نظيفة، ولكن كنخاف من كورونا.",
+    "context_question": "حالة دافية وكحة",
+    "answer": "خاصك تزور طبيب مختص فالصدر باش يشوفك ويعمل لك التحاليل اللازمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص الحالة الحمى والسعال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حالة دافية",
+        "كحة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالرئة وكحة قوية، خاصني نقوم من النوم بكح بزاف.",
+    "context_question": "وجع فالرئة وكحة قوية",
+    "answer": "ممكن يكون عندك التهاب فالرئة أو كورونا. خاصك تلبس الكمامة وتقلل من التدخين وتشرب الماء بكثرة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم آلام الرئة والسعال الشديد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالرئة",
+        "كحة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [
+        "التهاب فالرئة",
+        "كورونا"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق فالتنفس بعد كورونا، شنو ندير؟",
+    "context_question": "ضيق فالتنفس بعد كورونا",
+    "answer": "خاصك تتابع مع طبيب الصدر وتاخد الكورتيزون لحماية الرئة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس بعد كوفيد",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "كورتيزون"
+      ],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شربت خل وعانيت من اختناق، شنو ندير؟",
+    "context_question": "اختناق بعد شرب خل",
+    "answer": "هاد الشي ممكن يسبب تهيج في الشعب الهوائية. إذا استمرت الأعراض، خاصك تمشي للطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "إدارة الاختناق بعد شرب الخل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "اختناق"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس مع صوت صفير، شنو السبب؟",
+    "context_question": "ضيق فالتنفس مع صوت صفير",
+    "answer": "خاصنا نعرفو واش كاين كحة أو خفقان. هاد الأسئلة غادي تساعدنا نعرفو السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس مع صفير",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس",
+        "صوت صفير"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حرقة فالصدر وضيق فالتنفس، شنو ندير؟",
+    "context_question": "حرقة فالصدر وضيق فالتنفس",
+    "answer": "خاصنا نعرفو العوارض الأخرى بحال الحرارة أو الكحة. هاد الشي غادي يساعدنا نحدد الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تقييم حرقة الصدر وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حرقة فالصدر",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي بلغم مستمر وضيق فالتنفس، شنو ندير؟",
+    "context_question": "بلغم مستمر وضيق فالتنفس",
+    "answer": "خاصك تدير أشعة للصدر وتزور طبيب الصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص البلغم المستمر وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "بلغم",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [
+        "أشعة للصدر"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس ووجع فالعنق، شنو ندير؟",
+    "context_question": "ضيق فالتنفس ووجع فالعنق",
+    "answer": "خاصك تمشي لطبيب الصدر وتعمل الفحوصات اللازمة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس والألم في الرقبة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس",
+        "وجع فالعنق"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [
+        "الفحوصات اللازمة"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي دوخة وسعال بعد كورونا، شنو ندير؟",
+    "context_question": "دوخة وسعال بعد كورونا",
+    "answer": "خاصك تراقب الأعراض ديالك، وإذا استمرت، خاصك تمشي للطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الدوخة والسعال بعد كورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "دوخة",
+        "سعال"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالصدر من 3 أيام، شنو ندير؟",
+    "context_question": "وجع فالصدر من 3 أيام",
+    "answer": "خاصك تمشي لطبيب الرئة باش يشوفك ويعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ألم الصدر لمدة 3 أيام",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس بعد ما استعملت بخاخ، شنو ندير؟",
+    "context_question": "ضيق فالتنفس بعد استعمال بخاخ",
+    "answer": "إذا كانت نسبة الأكسجين طبيعية، كافيك تستعمل بخاخ الفنتولين. أما إذا كانت منخفضة، خاصك تمشي للطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس بعد استخدام البخاخ",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "بخاخ",
+        "الفنتولين"
+      ],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [
+        "نسبة الأكسجين"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب فالصدر، شنو ندير؟",
+    "context_question": "التهاب فالصدر",
+    "answer": "خاصك تمشي لطبيب باش يشوف الحالة ويعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التهاب الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالصدر، شنو ندير؟",
+    "context_question": "عندي وجع فالصدر",
+    "answer": "خاصك تدير أشعة للصدر وتزور طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ألم الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "هاكاش معناتو نتائج التحليل صحيحة؟",
+    "context_question": "نتائج التحليل",
+    "answer": "التحاليل مزيانة والحمد لله. خاصك غير تتبع التعليمات ديال الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Respiratory diseases",
+    "article_title": "تفسير نتائج التحليل الطبي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فزور ووجع فصدر وكحة خفيفة، واش هادشي كورونا؟",
+    "context_question": "عندي وجع فزور ووجع فصدر وكحة خفيفة",
+    "answer": "يمكن يكون عندك كورونا إذا كان عندك حرارة وألم فالجسم. من الأفضل تدير مسحة للتأكد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص أعراض كورونا: ألم في الصدر وسعال خفيف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فزور",
+        "وجع فصدر",
+        "كحة خفيفة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق فالتنفس، هاد الحالة طلعاتلي من جوج أسابيع.",
+    "context_question": "كنعاني من ضيق فالتنفس",
+    "answer": "خاصك تدير أشعة بالرنين المغناطيسي للصدر وتزور طبيب الصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالنوم، ماقدرتش نتنفس الهواء.",
+    "context_question": "عندي مشكل فالنوم وضيق فالتنفس",
+    "answer": "هادشي غالبا كيكون حساسية فالصدر، خاصك زيارة لدكتور الصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج مشاكل النوم وضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "مشكل فالنوم",
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من وجع فالجهة الشمالية ديال الصدر مع الخدر فالأيادي.",
+    "context_question": "كنعاني من وجع فالجهة الشمالية ديال الصدر مع الخدر فالأيادي",
+    "answer": "سلامات، خاصك تمشي لدكتور القلب باش تدير الفحوصات اللازمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص ألم الجهة الشمالية من الصدر مع خدر في اليدين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالجهة الشمالية ديال الصدر",
+        "الخدر فالأيادي"
+      ],
+      "medical_field": [
+        "القلب"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنت كتشعر بوجع فالصدر وماقدرتش نتنفس فالليل.",
+    "context_question": "كنت كتشعر بوجع فالصدر وصعوبة فالتنفس",
+    "answer": "يمكن تكون عندك حساسية للهواء، خاصك زيارة لدكتور الصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ألم الصدر وصعوبة التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر",
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي واحد لي كورونا وعندو ربو وكحة ماشي كتوقفش.",
+    "context_question": "عندي واحد لي كورونا وعندو ربو وكحة ماشي كتوقفش",
+    "answer": "يمكن استعمال لسيليجون يخفف الكحة، ولكن خاصه يعمل راديوغرافيا للصدر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج كورونا مع الربو والسعال المستمر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "بغيت نعرف واش لما يشفى الشخص من كورونا بعد أسبوعين كينقل العدوى؟",
+    "context_question": "لما يشفى الشخص من كورونا بعد أسبوعين كينقل العدوى",
+    "answer": "إذا كان شخص مصاب بكورونا، خاصه ثلاثة أسابيع باش يقدر يختلط مع الناس.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Respiratory diseases",
+    "article_title": "مدة العزل بعد الإصابة بكورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش نقدر ناخذ حبوب ريمديسيف وأنا مصابة بكورونا؟",
+    "context_question": "واش نقدر ناخذ حبوب ريمديسيف وأنا مصابة بكورونا",
+    "answer": "ماشي من المناسب تاخد دوا لمفاصل فحالة كورونا. خاصك تستاشر مع طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج كورونا بدواء الريمديسيفير",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالتنفس وألم فالصدر، كيفاش نتعامل معاه؟",
+    "context_question": "ضيق التنفس وألم فالصدر",
+    "answer": "خاصك تزور طبيب باش يدير ليك تحاليل لوظائف الرئتين.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس والألم فالصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس",
+        "ألم فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش يمكن نستعمل فيتاسيد ج بعد فونتولين؟",
+    "context_question": "استعمال فيتاسيد ج بعد فونتولين",
+    "answer": "ما كاين حتى مشكل، ولكن خاصك تستاشر مع طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "استعمال فيتامين ج بعد فونتولين",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "فيتاسيد ج",
+        "فونتولين"
+      ],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "والدي كيعاني من التهاب فالتنفس، واش كاين مشكل مع الدوا؟",
+    "context_question": "التهاب فالتنفس عند والدي",
+    "answer": "ما كاين حتى مشكل، خاصك غير تتابع الحالة مع الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التهاب التنفس عند الوالد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ضيق فالنفس وبلغم من ٥ شهور.",
+    "context_question": "ضيق النفس وبلغم منذ ٥ أشهر",
+    "answer": "خاصك تزور طبيب مختص فالأمراض التنفسية. يمكن يكون السبب التهاب القصبات الهوائية.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق النفس والبلغم المزمن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق النفس",
+        "بلغم"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [
+        "التهاب القصبات الهوائية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالحنجرة ووجع فالصدر، واش هادي حساسية؟",
+    "context_question": "وجع فالحنجرة ووجع فالصدر",
+    "answer": "يمكن تكون حساسية، ولكن خاصك تزور طبيب باش يشوف الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج وجع الحنجرة والصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالحنجرة",
+        "وجع فالصدر"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [
+        "حساسية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنحس بالتخناق من النوم، شنو ندير؟",
+    "context_question": "التخناق من النوم",
+    "answer": "خاصك تزور طبيب، يمكن يكون عندك مشكل صحي آخر.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج التخناق من النوم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التخناق"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "والدتي كتعاني من التهاب فالرئة بعد كورونا، شنو ندير؟",
+    "context_question": "التهاب فالرئة بعد كورونا عند والدتي",
+    "answer": "خاصها تتابع نسبة الأكسجين وتزور الطبيب بانتظام.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory diseases",
+    "article_title": "متابعة التهاب الرئة بعد كورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب فالرئة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [
+        "كورونا"
+      ],
+      "Test": [
+        "نسبة الأكسجين"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية للبنسلين، واش كاين خطر مع كورونا؟",
+    "context_question": "حساسية للبنسلين وخطر كورونا",
+    "answer": "ما كاينش دليل على أن الحساسية للبنسلين تزيد من خطر كورونا. خاصك تتابع علاج الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج الحساسية للبنسلين وكورونا",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "بنسلين"
+      ],
+      "sympt": [
+        "حساسية للبنسلين"
+      ],
+      "medical_field": [
+        "الحساسية والمناعة"
+      ],
+      "disease": [
+        "كورونا"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنعاني من ضيق وكيتحول لخفقان، شنو ندير؟",
+    "context_question": "ضيق التنفس وخفقان",
+    "answer": "يمكن يكون السبب نفسي، ولكن خاصك تتابع مع طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق التنفس والخفقان",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس",
+        "خفقان"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي دوار وضيق فالنفس مع ضغط منخفض.",
+    "context_question": "دوار، ضيق فالنفس، ضغط منخفض",
+    "answer": "خاصك تزور الطبيب وتعمل فحوصات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "تشخيص الدوار وضيق النفس والضغط المنخفض",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "دوار",
+        "ضيق فالنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [
+        "فحوصات"
+      ],
+      "Result": [
+        "ضغط منخفض"
+      ]
+    }
+  },
+  {
+    "question": "عندي ضيق فالنفس مع عطسة جافة.",
+    "context_question": "ضيق فالنفس مع عطسة جافة",
+    "answer": "ألف سلامة، خاصك تدير تحليل دم كامل. ممكن تحتاج أدوية مثل السالبوفنت.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Respiratory diseases",
+    "article_title": "علاج ضيق النفس والعطسة الجافة",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "السالبوفنت"
+      ],
+      "sympt": [
+        "ضيق فالنفس",
+        "عطسة جافة"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [
+        "تحليل دم كامل"
+      ],
+      "Result": []
+    }
+  }
+]

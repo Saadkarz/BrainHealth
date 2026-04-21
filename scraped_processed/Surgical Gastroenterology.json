@@ -1085,7 +1085,7 @@
     }
   },
   {
-    "question": "Hi, Why does my heartburn go away when I lay down in the bed and increases when I sit upright?",
+    "question": "Why does my heartburn go away when I lay down in the bed and increases when I sit upright?",
     "context_question": "Inquiring about heartburn symptoms related to body position.",
     "answer": "Heartburn is caused by acid entering the esophagus. Certain drugs and postural changes can help relieve symptoms.",
     "language": "English",
@@ -1782,7 +1782,7 @@
     }
   },
   {
-    "question": "Hello, doctor, There is a sensual pain near my navel, and that area is a little stiff; pressure needs to be exerted when I want to excrete my stool. It is from the last one or two weeks.",
+    "question": "There is a sensual pain near my navel, and that area is a little stiff; pressure needs to be exerted when I want to excrete my stool. It is from the last one or two weeks.",
     "context_question": "I have had dull pain near my navel and stiffness for one to two weeks, needing to strain during bowel movements.",
     "answer": "The pain near your navel could indicate constipation, mild intestinal bloating, or early signs of gastrointestinal issues. Increase fiber intake and stay hydrated.",
     "language": "English",

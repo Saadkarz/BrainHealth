@@ -1,0 +1,2012 @@
+[
+  {
+    "question": "واش كاين شي دوا لحمى الضنك؟",
+    "context_question": "واش كاين دوا لحمى الضنك؟",
+    "answer": "ماكاينش دوا خاص لحمى الضنك. المريض كيتشافى بوحدو، ولكن خاصو يرتاح ويشرب بزاف ديال السوايل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج حمى الضنك",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالصدر، شنو ندير؟",
+    "context_question": "عندي وجع فالصدر",
+    "answer": "خاصك تشوف طبيب باش يشوف الحالة ديالك. ممكن يكون عندك شي حاجة خاصة تحتاج علاج.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Respiratory System",
+    "article_title": "أسباب ألم الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالصدر"
+      ],
+      "medical_field": [
+        "Respiratory System"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالمعدة وراسي كيدور.",
+    "context_question": "عندي وجع فالمعدة وراسي كيدور",
+    "answer": "خاصك تمشي عند طبيب باش يتأكد من الحالة. هاد الأعراض ممكن تكون خطيرة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Digestive System",
+    "article_title": "أسباب ألم المعدة والدوار",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالمعدة",
+        "وجع فالرأس"
+      ],
+      "medical_field": [
+        "Digestive System"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش العدوى تنتقل من فيروس الكبدة للدرية؟",
+    "context_question": "واش العدوى تنتقل من فيروس الكبدة للدرية؟",
+    "answer": "نعم، العدوى ممكن تنتقل، ولكن خاص تكون عندك احتياطات. من الأحسن تستاشر طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "انتقال عدوى فيروس الكبد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الدوا لانتفاخ البطن؟",
+    "context_question": "شنو هو الدوا لانتفاخ البطن؟",
+    "answer": "خاصك تتبع نصائح غذائية وتستعمل شي دوا خاص بالانتفاخ. من الأحسن تستاشر طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Digestive System",
+    "article_title": "علاج انتفاخ البطن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "انتفاخ البطن"
+      ],
+      "medical_field": [
+        "Digestive System"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش ممكن نديرو تحليل د الدم لفيروس إيدز فالنفس النهار؟",
+    "context_question": "واش ممكن نديرو تحليل د الدم لفيروس إيدز فالنفس النهار؟",
+    "answer": "من الأفضل تنتظر شوية بعد التعرض للفيروس قبل ما تدير التحليل. النتائج ما غاديش تكون دقيقة فالنفس النهار.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "فحص فيروس الإيدز",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش ممكن نمرض من قطة؟",
+    "context_question": "واش ممكن نمرض من قطة؟",
+    "answer": "نعم، كاين بعض الأمراض اللي ممكن تنتقل من الحيوانات للإنسان. خاصك تكون حذر وتعتني بالنظافة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "الأمراض المنقولة من القطط",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش الجرح كيتعقم بالليمون والعسل؟",
+    "context_question": "واش الجرح كيتعقم بالليمون والعسل؟",
+    "answer": "الليمون والعسل عندهم خصائص تعقيم، ولكن من الأفضل تستعمل شي منتج طبي معتمد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Surgery",
+    "article_title": "تعقيم الجروح بالليمون والعسل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Surgery"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالرأس كيزيد مع الجوع.",
+    "context_question": "عندي وجع فالرأس كيزيد مع الجوع",
+    "answer": "هاد الشي ممكن يكون بسبب الجوع أو توتر. خاصك تأكل مزيان وتستراح.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Nervous System",
+    "article_title": "أسباب صداع الجوع",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالرأس"
+      ],
+      "medical_field": [
+        "Nervous System"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي أعراض ديال التايفويد، شنو ندير؟",
+    "context_question": "عندي أعراض ديال التايفويد",
+    "answer": "خاصك تمشي عند طبيب باش يدير لك الفحوصات اللازمة. الأعراض كيمكن تكون خطيرة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "أعراض التيفوئيد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الفيروس سي؟",
+    "context_question": "شنو هو الفيروس سي؟",
+    "answer": "فيروس الكبد سي هو فيروس كيسبب التهاب الكبد و كيأثر على صحة الكبد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض المعدية",
+    "article_title": "ما هو فيروس الكبد سي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الحل ديال المعدة؟",
+    "context_question": "شنو هو الحل ديال المعدة؟",
+    "answer": "خاصنا نديرو فحص للجرثومة الحلزونية الهيليكوبكتر بيلوري باش نعرفو واش كاين شي حاجة فالمعدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الجهاز الهضمي",
+    "article_title": "علاج مشاكل المعدة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هوما أعراض داء فوكني؟",
+    "context_question": "شنو هوما أعراض داء فوكني؟",
+    "answer": "داء فوكني كيأثر على الجهاز العصبي المركزي و الأعراض كتختلف من واحد لواحد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض العصبية",
+    "article_title": "أعراض داء فوكني",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض العصبية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش مريض بالسيدا يقدر يتزوج؟",
+    "context_question": "واش مريض بالسيدا يقدر يتزوج؟",
+    "answer": "ممكن يتزوج، ولكن خاصو يكون واعي بالمخاطر. خاصو يتشاور مع طبيب قبل ما ياخد أي قرار.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض المعدية",
+    "article_title": "زواج مريض الإيدز",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين مرض الضمور الوراثي؟",
+    "context_question": "واش كاين مرض الضمور الوراثي؟",
+    "answer": "كاين، و الجديد هو استعمال الخلايا الجذعية. ولكن نسبة النجاح مازال منخفضة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض الوراثية",
+    "article_title": "ما هو الضمور الوراثي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش لويفيس فيروس معدي؟",
+    "context_question": "واش لويفيس فيروس معدي؟",
+    "answer": "أه، لويفيس فيروس معدي بزاف وكيأثر على المناعة. خاص الحذر من الاتصال مع المصابين.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "الأمراض المعدية",
+    "article_title": "هل فيروس لويفيس معدي؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي بنت عندها مرض الفينيل ألانين، واش كاين شي طبيب نقدر نستاشر معاه؟",
+    "context_question": "عندي بنت عندها مرض الفينيل ألانين، واش كاين شي طبيب نقدر نستاشر معاه؟",
+    "answer": "خاصك تشوف طبيب مختص في الأمراض الوراثية أو طبيب عصباني. غادي يساعدك فهاد الموضوع.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض الوراثية",
+    "article_title": "طبيب مختص للأمراض الوراثية لطفلة الفينيل ألانين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين شي واحد فالعالم اللي تقاد من فيروس سي؟",
+    "context_question": "واش كاين شي واحد فالعالم اللي تقاد من فيروس سي؟",
+    "answer": "نسبة الشفاء من فيروس سي كتوصل لـ20%. خاص العلاج يكون مبكر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض المعدية",
+    "article_title": "نسبة الشفاء من فيروس سي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش شلل ريحاش من الأمراض الوراثية؟",
+    "context_question": "واش شلل ريحاش من الأمراض الوراثية؟",
+    "answer": "أه، مرض الشلل الرعاشي كيتسبب فيه الوراثة. يمكن يتظهر حتى فالعمر الكبير.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الأمراض الوراثية",
+    "article_title": "هل الشلل الرعاشي وراثي؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي سخانة فالمعدة، شنو السبب؟",
+    "context_question": "عندي سخانة فالمعدة، شنو السبب؟",
+    "answer": "يمكن يكون عندك قلس معدي مريئي. خاصك تشوف طبيب باش يتأكد من الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "الجهاز الهضمي",
+    "article_title": "سبب السخانة في المعدة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سخانة فالمعدة"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو علاج فيروس كورونا؟",
+    "context_question": "علاج فيروس كورونا",
+    "answer": "ماكاينش علاج محدد، ولكن كاين شي دوايات لي تقدر تخفف الأعراض. خاصك تستاشر طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج فيروس كورونا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين علاج التهاب الكبد؟",
+    "context_question": "علاج التهاب الكبد",
+    "answer": "العلاج كيتطلب مضادات الفيروسات وراحة. خاصك تستاشر طبيب باش يحدد لك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج التهاب الكبد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو مرض البارڤي؟",
+    "context_question": "مرض البارڤي",
+    "answer": "هو مرض كيشبه الحمى التيفية، والأعراض ديالو خفيفة. خاصك تستاشر طبيب إذا كان عندك شك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "مرض البارفو",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش 100 يوم كافيين باش ندير تيست لفيروس لوسس؟",
+    "context_question": "تيست لفيروس لوسس",
+    "answer": "إي، هاد الوقت كافي حيت كاينة فترة بين الإصابة وظهور الأجسام المضادة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "فترة اختبار فيروس اللوبوس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ولد عندو ضمور دماغي وضمور عصب البصر. واش كاين شي علاج؟",
+    "context_question": "ضمور دماغي وضمور عصب البصر",
+    "answer": "ماكاينش علاج فعال للضمور الدماغي. خاص استشارة طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Neurology",
+    "article_title": "علاج الضمور الدماغي والبصري",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضمور دماغي",
+        "ضمور عصب البصر"
+      ],
+      "medical_field": [
+        "Neurology"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عافاك، واش خاصنا نديرو تيست الموروثات بيني وبين راجلي؟",
+    "context_question": "تيست الموروثات بين الزوجين",
+    "answer": "إي، خاص تقييم للأمراض الجينية في العائلة. خاص تشاور مع مستشار.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Genetic Diseases",
+    "article_title": "فحص الموروثات قبل الزواج",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Genetic Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عافاك، كاين شي علاج لوجع المعدة؟",
+    "context_question": "علاج وجع المعدة",
+    "answer": "إذا كان الوجع مصاحب بالحرقة، خاصك تشوف طبيب. يمكن تكون عندك جرثومة الحلزونية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Gastroenterology",
+    "article_title": "علاج وجع المعدة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالمعدة",
+        "حرقة"
+      ],
+      "medical_field": [
+        "Gastroenterology"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الفحص للتأكد من البلهارسيا المعوية؟",
+    "context_question": "فحص البلهارسيا المعوية",
+    "answer": "تشخيص البلهارسيا كيتضمن فحص البراز وعينات من المستقيم. كيتشاف البيض.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "تشخيص البلهارسيا المعوية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش مرض أنيميا الفول من الأمراض الوراثية؟",
+    "context_question": "أنيميا الفول وراثية",
+    "answer": "إي، أنيميا الفول مرض وراثي. خاص فحص الدم للثلاسيميا قبل الزواج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Genetic Diseases",
+    "article_title": "أنيميا الفول الوراثية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Genetic Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كايتصاب بالعدوى من واحد فيه السل؟",
+    "context_question": "انتقال عدوى السل",
+    "answer": "إي، السل كيتنقل عن طريق الرذاذ. خاص الحذر من الأشخاص المصابين.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "انتقال عدوى السل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "تحليل الاجسام المضادة للايدز مامدى دقته؟",
+    "context_question": "تحليل الاجسام المضادة للايدز",
+    "answer": "التحاليل دقيقة بزاف. إذا كان عندك شك، ممكن تعاود التحليل فمختبر آخر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "تحليل الأجسام المضادة للإيدز",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ممكن نتسرب فيروس السيدا باستعمال الواقي الذكري مع مرا مصابة وعارف بلي عندي حساسية فالجهاز التناسلي؟",
+    "context_question": "استعمال الواقي الذكري مع مرا مصابة بالسيدا وحساسية جهاز تناسلي",
+    "answer": "إذا استعملتي الواقي الذكري بشكل صحيح، ماكاينش انتقال للفيروس.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "استعمال الواقي الذكري مع مصابة بالسيدا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "نقدر نتزوج مع انيميا؟",
+    "context_question": "الزواج مع انيميا",
+    "answer": "خاصنا نعرفو نوع فقر الدم عندكم، وكننصحو باستشارة طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "الزواج مع فقر الدم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "انيميا"
+      ],
+      "medical_field": [
+        "الأمراض الدموية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "الهربس كيمنع من الجواز؟",
+    "context_question": "الهربس وتأثيره على الزواج",
+    "answer": "الهربس ماكيمنعش من العلاقة الزوجية، وكيقدر يتعالج بالأدوية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "الهربس وتأثيره على الزواج",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الهربس"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو غادي يوقع إلا كانت الأم مصابة بمرض الجي سكس بي دي والأب بالسكلسل؟",
+    "context_question": "الأمراض الوراثية عند الأبوين وتأثيرها على الأطفال",
+    "answer": "كاين خطر على الدراري، خاصنا نعرفو الوضع الوراثي ديالهم.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "الأمراض الوراثية وتأثيرها على الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع ف راسي وسخانة ونقصت شهيتي.",
+    "context_question": "وجع رأس، سخانة، وفقدان شهية",
+    "answer": "خاصك دير فحص دم وفحص بول، وضروري تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "وجع الرأس والسخانة وفقدان الشهية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع ف راسي",
+        "سخانة",
+        "نقصت شهيتي"
+      ],
+      "medical_field": [
+        "الأمراض العامة"
+      ],
+      "disease": [],
+      "Test": [
+        "فحص دم",
+        "فحص بول"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "يمكن يتنقل مرض الإيدز من جرح مصاب لواحد آخر؟",
+    "context_question": "انتقال فيروس الإيدز عبر الجروح",
+    "answer": "نعم، يمكن يتنقل فيروس الإيدز عن طريق الدم، خاصنا نتأكدو من هادشي.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "انتقال فيروس الإيدز عبر الجروح",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كاين شي مضاعفات أخرى ديال السكر؟",
+    "context_question": "مضاعفات مرض السكري",
+    "answer": "اه، كاين التهاب الأعصاب كأحد الأعراض. خاصك تنقص السكر فالدم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "مضاعفات مرض السكري",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب الأعصاب"
+      ],
+      "medical_field": [
+        "الأمراض المزمنة"
+      ],
+      "disease": [
+        "السكري"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ممكن يتنقل فيروس من البعوض؟",
+    "context_question": "انتقال الفيروسات عبر البعوض",
+    "answer": "الدراسات ما أثبتتش أن الفيروسات كتنتقل عبر البعوض. من المحتمل أنه لا.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "انتقال الفيروسات عبر البعوض",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنستعمل شفرة وكنخاف نكون مصاب بالايدز. شنو ندير؟",
+    "context_question": "استعمال شفرة وخوف من الإصابة بالإيدز",
+    "answer": "خاصك تدير تيست لفيروس الإيدز. هادشي هو الحل.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "استعمال شفرة والخوف من الإيدز",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [
+        "تيست لفيروس الإيدز"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "مراتي عندها تشنجات مهبلية. شنو هو العلاج؟",
+    "context_question": "مراتي عندها تشنجات مهبلية",
+    "answer": "خاصها تمشي لطبيب النساء باش يشوف ليها الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "تشنجات مهبلية عند الزوجة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تشنجات مهبلية"
+      ],
+      "medical_field": [
+        "طب النساء"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب كبدي فصنف سي. واش كاين شي خطورة على الزوجة؟",
+    "context_question": "عندي التهاب كبدي فصنف سي",
+    "answer": "ماكاينش خطورة كبيرة. خاصكم غير تتجنبوا اختلاط الدم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "التهاب الكبد فصنف سي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الكبد"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالظهر. كاين احتمال يكون معدي.",
+    "context_question": "عندي وجع فالظهر",
+    "answer": "خاصني نعرفو الأعراض بالتفصيل باش نقدر نعطيك تشخيص صحيح.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "وجع الظهر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالظهر"
+      ],
+      "medical_field": [
+        "الظهر"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "جرحت يدي بزجاج. مشيت للصبيطار.",
+    "context_question": "جرحت يدي بزجاج",
+    "answer": "ماكاينش داعي لأخذ مضاد حيوي، حيت الزجاج نقي.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "جرح اليد بالزجاج",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجراحة"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "خطيبي دار تحليل دم ولقاو فيروس (سي) و(ب)، ولكن ما لقاو والو. شنو نديرو دابا؟",
+    "context_question": "خطيبي دار تحليل دم ولقاو فيروس (سي) و(ب), ولكن ما لقاو والو",
+    "answer": "خاصكم تشوفو طبيب مختص باش يحدد العلاج المناسب. مضادات الفيروسات كيمكن تكون فعالة، ولكن خاص تقييم الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "فيروس (ب) و(سي) بدون أعراض",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو مرض الهنتنغتون وكيفاش نقدر نعرف أكثر عليه؟",
+    "context_question": "شنو هو مرض الهنتنغتون",
+    "answer": "مرض الهنتنغتون هو مرض وراثي كيتسبب فمشاكل فالحركة والسلوك. للأسف، مازال ماكاينش علاج نهائي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "مرض الهنتنغتون: مشاكل فالحركة والسلوك",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش المختبرات العادية تقدر تحدد فيروس أنفلونزا الخنازير؟",
+    "context_question": "واش المختبرات العادية تقدر تحدد فيروس أنفلونزا الخنازير",
+    "answer": "المختبرات العادية ما كافيش، خاص مختبرات متخصصة باش يقدرو يحددو الفيروس بدقة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "تحديد فيروس أنفلونزا الخنازير: دور المختبرات المتخصصة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو الفحوصات اللي خاصني ندير قبل الزواج؟",
+    "context_question": "شنو الفحوصات اللي خاصني ندير قبل الزواج",
+    "answer": "خاصك تدير فحوصات وراثية باش تعرف الحالة الصحية ديالك وديال الشريكة. هادشي مهم خصوصا فالعائلات اللي فيها أمراض وراثية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "فحوصات قبل الزواج: أهمية الحالة الصحية والوراثية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شحال من احتمال كاين باش يجيبو ولاد معاقين من أم عندها خوتها معاقين؟",
+    "context_question": "شحال من احتمال كاين باش يجيبو ولاد معاقين من أم عندها خوتها معاقين",
+    "answer": "الاحتمال كيعتمد على نوع الإعاقة. خاص استشارة طبيب مختص فالأمراض الوراثية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "إعاقة الأطفال: احتمالات حسب نوع الإعاقة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مرض مزمن فالمعدة، شنو نصيحتك على الماكلة؟",
+    "context_question": "عندي مرض مزمن فالمعدة",
+    "answer": "خاصك تاكل فواكه وخضار، وتجنب الأطعمة الدهنية. شرب الماء بكثرة مهم كذلك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج مرض المعدة المزمن: الأكل الصحي والماء",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "مرض مزمن فالمعدة"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش نرضع ولدي ولا نبعدها؟",
+    "context_question": "واش نرضع ولدي ولا نبعدها؟",
+    "answer": "العدوى ممكنة قبل مايبان الطفح. خاصك تشوفي الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "الطفح الجلدي عند الرضع: الاستشارة الطبية مهمة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "طب الأطفال"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش خاصني ندير تيست لفيروس د لسان؟",
+    "context_question": "واش خاصني ندير تيست لفيروس د لسان؟",
+    "answer": "من الأحسن تدير تيست، هادشي مهم. خاصك تكون مطمئن.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "تيست فيروس الهربس: الاطمئنان على الصحة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش ممكن نتنقل شي عدوى من أدوات مستعملة؟",
+    "context_question": "واش ممكن نتنقل شي عدوى من أدوات مستعملة؟",
+    "answer": "ماشي كلشي لي كاين فيه لعيب غادي ينتقل. خاصك تكوني حذرة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "انتقال العدوى من الأدوات: الحذر مطلوب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شحال كيبقا الفيروس د الايدز فالجسم؟",
+    "context_question": "شحال كيبقا الفيروس د الايدز فالجسم؟",
+    "answer": "فيروس نقص المناعة البشرية ما كيعيش أكثر من ساعات. كينقص خطر العدوى منين كيتعرض للجفاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "مدة بقاء فيروس الإيدز: الجفاف يقلل الخطر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شحال من وقت كيعطيوه مثبطات مضخة البروتون؟",
+    "context_question": "شحال من وقت كيعطيوه مثبطات مضخة البروتون؟",
+    "answer": "المضاد كيتعطى حسب الحاجة. الطبيب هو لي يحدد المدة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "مدة علاج مثبطات مضخة البروتون: حسب الحاجة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأدوية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو لي كايخلي شي واحد يتجشأ؟",
+    "context_question": "شنو لي كايخلي شي واحد يتجشأ؟",
+    "answer": "التجشؤ كيجي من بلع الهوا. خاصك تتجنبي المشروبات الغازية وتاكلي بشوية.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "أسباب التجشؤ: تجنب المشروبات الغازية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التجشؤ"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واحد الراجل خطبني، ولكن صحابو معاقين. أنا خايفة.",
+    "context_question": "واحد الراجل خطبني، ولكن صحابو معاقين. أنا خايفة.",
+    "answer": "خاصك تديري تحاليل جينية معاه. هادشي غادي يبين لك واش كاين شي مشاكل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "الفحوصات الجينية قبل الزواج: الاطمئنان على الصحة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "التحليل الجيني"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "أنا متزوجة وواجهت إجهاض مرتين. كيقولو كاين احتمال ديال خلل فالكروموسومات.",
+    "context_question": "أنا متزوجة وواجهت إجهاض مرتين. كيقولو كاين احتمال ديال خلل فالكروموسومات.",
+    "answer": "خاصكم تديرو تحاليل للحمض النووي. هادشي غادي يساعدكم تعرفو إذا كاين احتمال ولادة طفل معاق.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "الإجهاض المتكرر: تحاليل الحمض النووي مهمة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "علم الجينات"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ولدي عندو ورم فكرشو. درنا تحاليل و جاو سلبيين.",
+    "context_question": "ولدي عندو ورم فكرشو. درنا تحاليل و جاو سلبيين.",
+    "answer": "خاصنا نحيدو شي وحدة من الكولات ونحللوها مزيان.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "ورم الكرش: تحليل الكولات ضروري",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ورم"
+      ],
+      "medical_field": [
+        "الجراحة"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالمعدة. كنحس بالغثيان والقيء.",
+    "context_question": "عندي مشكل فالمعدة. كنحس بالغثيان والقيء.",
+    "answer": "خاصك تبعدي على الماكلة لي كتسبب ليك هاد الأعراض وتنظمي الوجبات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "مشاكل المعدة: تنظيم الوجبات والابتعاد عن المسببات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الغثيان",
+        "القيء"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي صداع فكتفي وبارد فالأطراف، واش كاين علاقة بيناتهم؟",
+    "context_question": "صداع وبرودة الأطراف",
+    "answer": "من الأفضل تشوف طبيب، حيث هاد الأعراض ممكن تكون مرتبطة بمشاكل صحية أخرى.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "أسباب برودة الأطراف والصداع",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صداع",
+        "برودة الأطراف"
+      ],
+      "medical_field": [
+        "الأعصاب"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "زوجتي عندها التهاب الكبد الفيروسي، واش كينتقل بالجماع؟",
+    "context_question": "التهاب الكبد الفيروسي",
+    "answer": "التهاب الكبد الفيروسي كيتعدى عن طريق الدم والجماع. خاصكم تكونو حذرين.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "طرق الوقاية من التهاب الكبد الفيروسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو علاج السكر؟",
+    "context_question": "علاج السكر",
+    "answer": "مازال ماكاينش علاج نهائي للسكر. خاصك تتابع مع طبيب ديالك وتلتزم بالنظام الغذائي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "كيفية التعامل مع مرض السكري",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المزمنة"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش التيفوئيد يقدر يتحول لمرض مزمن؟",
+    "context_question": "التيفوئيد",
+    "answer": "إلا ما تعالجش بشكل صحيح، يقدر يتحول لمرض مزمن. خاص استشارة طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "أعراض وعلاج مرض التيفوئيد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو سبب مرض البوال التخلفي؟",
+    "context_question": "مرض البوال التخلفي",
+    "answer": "مرض البوال التخلفي هو مرض وراثي نادر. كيتولد من بين 4000 و20000 حالة سنويا.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "معلومات عن مرض البوال التخلفي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ألم فالمعدة، شنو ندير؟",
+    "context_question": "ألم فالمعدة",
+    "answer": "خاصك تدير تحليل للبكتيريا الحلزونية. عافاك خبرني بالنتيجة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "تشخيص وعلاج آلام المعدة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ألم فالمعدة"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين نسبة ولاد معاقين من أم عندها إصابة بسيطة؟",
+    "context_question": "ولاد معاقين من أم عندها إصابة بسيطة",
+    "answer": "خاصنا نعرفو الحالة الصحية ديال الأم والأعراض. التحاليل الوراثية مهمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "مخاطر الإعاقة عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي دوخة وبول كحل، شنو ندير؟",
+    "context_question": "دوخة وبول كحل",
+    "answer": "البول الكحل كيعني كاين انسداد فالقنوات الصفراوية. خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "أسباب البول الكحلي والدوخة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "دوخة",
+        "بول كحل"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كل مرة كنضحك بزاف كنقي، شنو السبب؟",
+    "context_question": "نقي عند الضحك",
+    "answer": "ممكن يكون مشكل فالحلق. خاصك تشوف طبيب الأنف والأذن.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج احتباس النفس عند الضحك",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "نقي"
+      ],
+      "medical_field": [
+        "الأذن والأنف"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الأمراض الجينية الشائعة فشرق الأوسط؟",
+    "context_question": "الأمراض الجينية الشائعة فشرق الأوسط",
+    "answer": "أمراض الهيموغلوبين بحال التلاسيميا كيتعتبروا من الأمراض الشائعة. كاينين تاني أمراض أخرى خاصة فبعض المناطق.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "الأمراض الجينية الشائعة في المنطقة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش التهاب الكبد بيائي يقدر يتطور لشي حاجة خطيرة؟",
+    "context_question": "التهاب الكبد بيائي، تطور خطير",
+    "answer": "نعم، يقدر يتحول لمرض مزمن أو حتى سرطان فالكبد. خاص متابعة طبية.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "مضاعفات التهاب الكبد بيائي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [
+        "Hepatitis B",
+        "Liver cancer"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كيتطابقو زومات الدم ديال الخوت مع زوم ديال الوالد، هادشي كيعني بلي هوما خوت نفس الوالد؟",
+    "context_question": "تطابق فصيلة الدم بين الأخوة والوالد",
+    "answer": "ممكن يكون عندهم نفس فصيلة الدم، ولكن هادشي ما كيعنيش بالضرورة أنهم خوت من نفس الوالد.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "العلاقة بين فصائل الدم بين الأخوة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Genetic Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش هادو أعراض سرطان المعدة؟ كاين الغازات وكيطيح الوزن.",
+    "context_question": "أعراض محتملة لسرطان المعدة",
+    "answer": "خاصنا نديرو تنظير باش نتأكدو من الحالة. هاد الأعراض ممكن تكون مرتبطة بمشاكل أخرى.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "أعراض سرطان المعدة وطرق التشخيص",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "غازات",
+        "طيح الوزن"
+      ],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [
+        "Stomach cancer"
+      ],
+      "Test": [
+        "Endoscopy"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالبطن كيسبب ليا الحريق.",
+    "context_question": "مشكل فالبطن مع حريق",
+    "answer": "العلاج كيعتمد على السبب. خاصك تمشي عند الطبيب باش يشوف الحالة ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Digestive System",
+    "article_title": "أسباب الحرقة والألم في البطن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حريق فالبطن"
+      ],
+      "medical_field": [
+        "Digestive System"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو أحدث علاج للسل المعوي؟",
+    "context_question": "علاج للسل المعوي",
+    "answer": "كتستعمل 3 دوا ديال مضادات المتفطرات لمدة 12 شهر. خاصك تتبع العلاج بانتظام.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "طرق علاج السل المعوي",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "Anti-tuberculosis drugs"
+      ],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [
+        "Intestinal tuberculosis"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "السلام عليكم، عندي سخونة وراسي كايضرني.",
+    "context_question": "سخونة وألم فالرأس",
+    "answer": "يمكن تكون عندك أعراض مرضية، خاصك تمشي للطبيب باش يدير ليك الفحص.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "سخونة وألم فالرأس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سخونة",
+        "ألم فالرأس"
+      ],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نعرفو شي واحد مصاب بالإيدز؟",
+    "context_question": "كيفية تشخيص الإيدز",
+    "answer": "المرض ما كيبانش من برا، ولكن كيبان من بعد 45 يوم تقريبا. خاصك دير التحاليل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "كيفية تشخيص الإيدز",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [
+        "AIDS"
+      ],
+      "Test": [
+        "Blood test"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو غاندير مع راجلي اللي مريض بالأمراض المعدية؟",
+    "context_question": "ما يجب فعله مع زوج مصاب بأمراض معدية",
+    "answer": "خاصك تشوفي طبيب مختص باش يعطيك النصائح اللازمة. الصحة ديالك مهمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "ما يجب فعله مع زوج مصاب بأمراض معدية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "Infectious Diseases"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي مشكل فالمعدة، كتنزل ليا لعضم ديالي.",
+    "context_question": "مشكل فالمعدة مع ألم",
+    "answer": "يمكن يكون عندك التهاب أو مشكل آخر. خاصك تمشي عند الطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Digestive System",
+    "article_title": "مشكل فالمعدة مع ألم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ألم فالمعدة"
+      ],
+      "medical_field": [
+        "Digestive System"
+      ],
+      "disease": [
+        "Gastritis"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي التهاب فالمعدة واستعملت بزاف دالأدوية وما تحسنتش.",
+    "context_question": "التهاب المعدة مع عدم تحسن بالأدوية",
+    "answer": "العلاج للجرثومة فالمعدة هو كلاسيد 500 مغم مرتين فالنهار مع الفلغال 500 مغم تلات مرات فالنهار. خاصك دير التحليل باش تشوف واش العلاج خدم ولا لا.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Digestive System",
+    "article_title": "التهاب المعدة مع عدم تحسن بالأدوية",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "Clarithromycin",
+        "Flagyl"
+      ],
+      "sympt": [
+        "التهاب فالمعدة"
+      ],
+      "medical_field": [
+        "Digestive System"
+      ],
+      "disease": [
+        "Gastritis"
+      ],
+      "Test": [
+        "Blood test"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "أم عمرها 45 عام ودارت تيست ديال حمى التيفوئيد. واش هاد الدوا مزيان؟",
+    "context_question": "أم عمرها 45 عام ودارت تيست ديال حمى التيفوئيد",
+    "answer": "العلاج كايتضمن مضاد حيوي سميتو سيفلوكساسين. خاصها تراقب صحتها مع الطبيب بعد العلاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "أم عمرها 45 عام ودارت تيست ديال حمى التيفوئيد",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "سيفلوكساسين"
+      ],
+      "sympt": [
+        "حمى التيفوئيد"
+      ],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [
+        "حمى التيفوئيد"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الماكلة المزيانة لقولون العصبي؟",
+    "context_question": "ماكلة مزيانة لقولون العصبي",
+    "answer": "خاصك تتجنب الأطعمة اللي كتسبب التهيج، بحال منتجات الألبان. زيد شرب الماء وتجنب المشروبات الغازية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "ماكلة مزيانة لقولون العصبي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [
+        "قولون العصبي"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو تعني نتائج التحليل ديالي؟",
+    "context_question": "نتائج التحليل",
+    "answer": "النتائج كتشير لزيادة فأنزيمات الكبد، خاصك تشوف طبيب باش يعرف السبب ويطلب فحوصات إضافية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "نتائج التحليل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الكبد"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": [
+        "زيادة أنزيمات الكبد"
+      ]
+    }
+  },
+  {
+    "question": "واش زواجي من ولد ختي غادي يأثر على ولادي؟",
+    "context_question": "زواج من ولد ختي وتأثيره على الأولاد",
+    "answer": "حيت نتي مصابة بالأنيميا المنجلية، كاين احتمال كبير أن ولادكم يكونو مصابين. خاصك تشاوري طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "زواج من ولد ختي وتأثيره على الأولاد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [
+        "الأنيميا المنجلية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو أحسن علاج للسل؟",
+    "context_question": "علاج للسل",
+    "answer": "خاصك تاخد دوا الإيسونيازيد مع دوا آخر ضد السل. الطبيب هو اللي غادي يحدد لك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج للسل",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "الإيسونيازيد"
+      ],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض التنفسية"
+      ],
+      "disease": [
+        "السل"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حموضة قوية، شنو ندير؟",
+    "context_question": "حموضة قوية",
+    "answer": "خاصك تمشي لطبيب باش يدير لك فحص كامل. يمكن تحتاج دوا خاص للحموضة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "حموضة قوية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حموضة"
+      ],
+      "medical_field": [
+        "الجهاز الهضمي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو أحسن علاج للملاريا؟",
+    "context_question": "علاج للملاريا",
+    "answer": "الملاريا مرض معقد، خاصك تشاور مع طبيب باش يحدد لك العلاج المناسب حسب نوع المرض.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج للملاريا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الاستوائية"
+      ],
+      "disease": [
+        "الملاريا"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش التحليل ديالي خطير؟",
+    "context_question": "نتائج التحليل",
+    "answer": "إذا كان راجلك مريض بالأنيميا المنجلية، ولادكم يمكن يكونو في خطر. إلا ماكانش مريض، ماكاين حتى مشكل.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Infectious Diseases",
+    "article_title": "نتائج التحليل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الوراثية"
+      ],
+      "disease": [
+        "الأنيميا المنجلية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فظهري، شنو ندير؟",
+    "context_question": "وجع فظهر",
+    "answer": "يمكن يكون الألم بسبب التوتر، ولكن خاصك تشوف طبيب باش يعرف السبب الحقيقي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "وجع فظهر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فظهر"
+      ],
+      "medical_field": [
+        "الجهاز العضلي الهيكلي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش يمكن نعدي الفيروس من كاس واحد؟",
+    "context_question": "انتقال الفيروس من كأس واحد",
+    "answer": "العدوى كتنقل عن طريق الدم، وماشي عن طريق الشرب من كاس واحد. خاصك تحذر من الجروح والحقن.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Infectious Diseases",
+    "article_title": "انتقال الفيروس من كأس واحد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين شي علاج لمتلازمة كريبيلر ناجر للحامل؟",
+    "context_question": "متلازمة كريبيلر ناجر للحامل",
+    "answer": "ماكاينش علاج لمتلازمة كريبيلر ناجر. خاصك تستشيري طبيب مختص فالجينات. يمكن ديروا اختبارات قبل الولادة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "متلازمة كريبيلر ناجر عند الحوامل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الطب الوراثي"
+      ],
+      "disease": [
+        "متلازمة كريبيلر ناجر"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي احمرار فالفخذين وكنشك فالإيدز. شنو ندير؟",
+    "context_question": "احمرار فالفخذين وشك فالإيدز",
+    "answer": "استعملي الواقي الذكري، ولكن خاصك دير فحص للإيدز باش تتأكدي. الاحمرار يمكن يكون بسبب شي حاجة أخرى. ما تتقلقيش بزاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "احمرار الفخذين وشك بالإيدز",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "احمرار فالفخذين",
+        "إرهاق"
+      ],
+      "medical_field": [
+        "الأمراض المعدية"
+      ],
+      "disease": [
+        "الإيدز"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش مرض بهجت وراثي؟",
+    "context_question": "مرض بهجت",
+    "answer": "مرض بهجت يمكن يكون وراثي، ولكن خاص أعراض أخرى بحال التقرحات. خاصك تراجعي طبيب مختص باش يشخص الحالة. الله يبارك فيك بالصحة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "علاج مرض بهجت",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تقرحات"
+      ],
+      "medical_field": [
+        "الأمراض المناعية"
+      ],
+      "disease": [
+        "مرض بهجت"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هي الماكلة المزيانة لالتهاب الكبد؟",
+    "context_question": "التهاب الكبد",
+    "answer": "خاصك تاكل أطعمة غنية بالبروتينات والكربوهيدرات. تجنب الأكل الملوث واهتم بالفطور. العسل الأبيض مفيد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Infectious Diseases",
+    "article_title": "نصائح للتهاب الكبد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الكبد"
+      ],
+      "disease": [
+        "التهاب الكبد"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  }
+]

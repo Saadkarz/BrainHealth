@@ -43,7 +43,7 @@
     }
   },
   {
-    "question": "Hi, I am a 32 year old male. My MRI report says: Posterocentral protrusion of L4-5 disc is abutting the L5 nerve root bilaterally.",
+    "question": "I am a 32 year old male. My MRI report says: Posterocentral protrusion of L4-5 disc is abutting the L5 nerve root bilaterally.",
     "context_question": "I am a 32-year-old male with an MRI report showing L4-5 disc protrusion affecting the L5 nerve root.",
     "answer": "Your symptoms may indicate a recurrence of disc prolapse. An examination and possibly an MRI are needed to assess the situation. Back pain often results from pressure on ligaments rather than the disc itself.",
     "language": "English",
@@ -3298,7 +3298,7 @@
     }
   },
   {
-    "question": "Hello, I have had X-ray results and want some professional advice on how to head on with this and what options I should be considering.",
+    "question": "I have had X-ray results and want some professional advice on how to head on with this and what options I should be considering.",
     "context_question": "Had X-ray results and seeking professional advice on next steps.",
     "answer": "You have neck spasm, reversal of cervical lordosis, and a round back likely from Scheuermann disease. The neck responds to exercise with muscle relaxants, but mid back issues may require manual therapy.",
     "language": "English",

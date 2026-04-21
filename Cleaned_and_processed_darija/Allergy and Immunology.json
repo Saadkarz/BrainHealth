@@ -1,0 +1,2784 @@
+[
+  {
+    "question": "شنو هو علاج الحساسية من السمك؟",
+    "context_question": "علاج الحساسية من السمك",
+    "answer": "خاصك تشوف طبيب باش يحدد لك العلاج المناسب. كل حالة كتعتمد على الأعراض.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية السمك",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من القصاصات، شنو ندير؟",
+    "context_question": "حساسية من القصاصات",
+    "answer": "خاصك تجنب القصاصات وتستاشر مع طبيب مختص. هو اللي غادي يقدر يساعدك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب القصاصات عند الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كاين شي علاج لضيق التنفس؟",
+    "context_question": "علاج لضيق التنفس",
+    "answer": "العلاج كيعتمد على السبب. خاص استشارة طبيب لتحديد الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج ضيق التنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ضيق التنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نقدر نداوي الحساسية والتهاب الأنف؟",
+    "context_question": "علاج الحساسية والتهاب الأنف",
+    "answer": "خاصك تتجنب المسببات وتستعمل الأدوية اللي وصفها الطبيب. العلاج كيتطلب صبر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية والتهاب الأنف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب الأنف",
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "بغيت شي دوا للحساسية.",
+    "context_question": "دواء للحساسية",
+    "answer": "خاصك تمشي عند طبيب الحساسية. هو اللي غادي يصف لك الدوا المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أدوية الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو دواء حساسية الشرى؟",
+    "context_question": "دواء لحساسية الشرى",
+    "answer": "مضادات الهيستامين كتعطي نتيجة مزيانة. خاصك تستاشر مع طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الشرى",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية الشرى"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو الفرق بين الحساسية والربو؟",
+    "context_question": "الفرق بين الحساسية والربو",
+    "answer": "الحساسية والربو كيتعلقو ببعضهم. الحساسية كتقدر تسبب الربو.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "الفرق بين الحساسية والربو",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "ربو"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي وجع فالعينين وكنحس بحال إلا كيحرقوني. شنو السبب؟",
+    "context_question": "وجع في العينين وحرقة",
+    "answer": "يمكن تكون حساسية موسمية. خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية العين والحرقة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالعينين",
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حاساسية من لبسكويت.",
+    "context_question": "حساسية من بسكويت",
+    "answer": "خاصك تجنب المسببات ديال الحساسية. استاشر مع طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب البسكويت عند الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيتسبب في حكة قوية مع ظهور حبوب صغيرة.",
+    "context_question": "حكة وظهور حبوب صغيرة",
+    "answer": "يمكن تكون أكزيما أو حساسية. خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحكة والحبوب الصغيرة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "حبوب صغيرة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين شي علاج نهائي لحساسية؟",
+    "context_question": "واش كاين شي علاج نهائي لحساسية؟",
+    "answer": "نعم، العلاج المناعي ممكن يكون فعال إلا عرفنا السبب ديال الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "هل يوجد علاج نهائي للحساسية؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو الفرق بين الحساسية والتهاب الجلد؟",
+    "context_question": "الفرق بين الحساسية والتهاب الجلد",
+    "answer": "الحساسية كتسبب وجع وحكة، بينما التهاب الجلد كيتسبب فاحمرار وتهيج.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "الفرق بين الحساسية والتهاب الجلد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع",
+        "حكة",
+        "احمرار"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش الحليب حرام على مرض الحساسية ديال الغلوتين؟",
+    "context_question": "الحليب وحساسية الغلوتين",
+    "answer": "الحليب ممنوع إلا كان مخلط مع الطحين، خاصك تحذر.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "الحليب والحساسية للغلوتين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش عندي الحساسية ولا لا؟ النتائج ديال التحليل كانت 31.3.",
+    "context_question": "هل عندي حساسية؟ نتائج التحليل 31.3",
+    "answer": "القياس الطبيعي للحساسية فوق 100، خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "كيف أعرف إذا عندي حساسية؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش ممكن الحساسية د الما د الدم تسبب البلغم؟",
+    "context_question": "هل الحساسية للماء والدم تسبب البلغم؟",
+    "answer": "نعم، الحساسية ممكن تسبب البلغم وإفرازات من الأنف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "هل الحساسية للماء والدم تسبب البلغم؟",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "البلغم",
+        "إفرازات"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "الجلد كيتحسس من بعد ما كناكلو شي ماكلة حريفة؟",
+    "context_question": "الجلد يتحسس بعد أكل أطعمة حارة",
+    "answer": "يمكن تكون عندك حساسية، خاصك تشاور طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الجلد من الأطعمة الحارة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الإسمنت، واش كاين شي علاج؟",
+    "context_question": "عندي حساسية من الإسمنت، هل يوجد علاج؟",
+    "answer": "خاصك ماتلامسش الإسمنت وتستعمل الماسكات.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الإسمنت",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فالكاحل فالليل.",
+    "context_question": "عندي حكة في الكاحل ليلا",
+    "answer": "يمكن تكون حساسية من المواد اللي كاينة فالفراش، خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حكة الكاحل ليلا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو أحسن علاج للحساسية المزمنة؟",
+    "context_question": "ما هو أفضل علاج للحساسية المزمنة؟",
+    "answer": "الحقن ديال الزولير كيتعتبر مفيد فالعلاج ديال الحساسية المزمنة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية المزمنة بالحقن",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ملي كناكلو شي حاجة فيها الحليب، كيجيني الحساسية فوجهي.",
+    "context_question": "عندما آكل أشياء تحتوي على الحليب، أصاب بحساسية في الوجه",
+    "answer": "خاصك تشوف طبيب داخلي باش يدير اختبارات.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية الحليب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "العلاج ديال الارتيكاريا؟",
+    "context_question": "العلاج ديال الارتيكاريا",
+    "answer": "خاصنا نديرو فحص شامل باش نعرفو السبب ونعطيو العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الارتيكاريا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [
+        "ارتيكاريا"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عافاك شنو هي أحسن طريقة باش نحارب مرض الربو؟",
+    "context_question": "طرق علاج الربو",
+    "answer": "كاين علاج مناعي للربو الحساسي، خاصك تشاور طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الربو",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الربو"
+      ],
+      "disease": [
+        "ربو"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هوما الأسباب ديال الحساسية؟",
+    "context_question": "أسباب الحساسية",
+    "answer": "مسببات الحساسية كثيرة، وكتظهر فاختبارات الجلد والدم.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [
+        "حساسية"
+      ],
+      "Test": [
+        "اختبارات الجلد",
+        "اختبارات الدم"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "كنحس بالحكة فصبّاطي اليمين، خصوصا فالليل.",
+    "context_question": "حكة في القدم اليمنى خاصة في الليل",
+    "answer": "يمكن تكون عندك حساسية أو التهاب. من الأفضل تشوف طبيب باش يحدد السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حكة القدم اليمنى",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [
+        "حساسية",
+        "التهاب"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "مراتي عندها حساسية من الروائح، جربت بزاف وما نجحت والو.",
+    "context_question": "حساسية من الروائح عند الزوجة",
+    "answer": "خاصها تتجنب الروائح القوية، وضروري تشوف طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الروائح عند الزوجة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [
+        "حساسية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الحليب، واش كاين شي حل؟",
+    "context_question": "حساسية من الحليب",
+    "answer": "من الأفضل تتجنب الحليب ومشتقاته. استشر طبيب باش يعطيك نصائح مناسبة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الحليب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية من الحليب"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [
+        "حساسية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الريحة ديال الدخان والعطر.",
+    "context_question": "حساسية من الروائح",
+    "answer": "خاصك تتجنب الروائح هادي. يمكن تاخد مضادات الحساسية إذا كانت الأعراض قوية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الروائح",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضادات الحساسية"
+      ],
+      "sympt": [
+        "حساسية من الريحة"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [
+        "حساسية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش العصافير تسبب الحساسية لولد عندو 18 شهر وكيعاني من الربو؟",
+    "context_question": "هل العصافير تسبب حساسية لطفل مصاب بالربو",
+    "answer": "نعم، العصافير يمكن تكون سبب للحساسية. خاصك تراقب الأعراض ديالو وتستاشر طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاقة العصافير بحساسية الربو",
+    "entities": {
+      "age": [
+        "18 شهر"
+      ],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "ربو"
+      ],
+      "medical_field": [
+        "الأمراض التنفسية"
+      ],
+      "disease": [
+        "حساسية",
+        "ربو"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كايتعالج الارتكارية؟",
+    "context_question": "علاج الارتكارية",
+    "answer": "الارتكارية كتعتمد على السبب. خاصك تشوف طبيب باش يدير لك الفحوصات اللازمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الارتكارية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ارتكارية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [
+        "ارتكارية"
+      ],
+      "Test": [
+        "الفحوصات اللازمة"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين شي علاج للحساسية فمراكش و فكازا؟",
+    "context_question": "علاج الحساسية في مراكش وكازابلانكا",
+    "answer": "خاصك تشوف طبيب مختص فالحساسية. غادي يحدد لك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية في مراكش وكازابلانكا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [
+        "حساسية"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ملي كنشوف شي حاجة ولا كنسمع شي صوت، كنحس بحال إلا كايتسد ليا واحد الجرحة فالصبعان ديالي وكنلقى صعوبة فالتنفس.",
+    "context_question": "كنحس بحال إلا كايتسد ليا واحد الجرحة فالصبعان ديالي وكنلقى صعوبة فالتنفس.",
+    "answer": "خاصك تشوف طبيب فورا. هاد الأعراض خطيرة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علامات خطيرة فالحساسية والتنفس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صعوبة فالتنفس"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فالنيف مازال ما شفتش الطبيب، بغيت شي علاج.",
+    "context_question": "عندي حكة فالنيف.",
+    "answer": "يمكن العلاج ديال الإندهاستامين يساعدك. خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحكة فالأنف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة فالنيف"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش كايعالجو حساسية الدخان للجلد ملي كنعرف بلي كانستعمل شي كريم ديال بيتاميت؟",
+    "context_question": "عندي حساسية الدخان للجلد.",
+    "answer": "خاصك تشوف طبيب مختص. ما كاينش علاج محدد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية الجلدية للدخان",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من النيف والصدر وخاصني ناخد دوا بزاف، حتى وصلت لدرجة الإصابة بالكيتوس.",
+    "context_question": "عندي حساسية من النيف والصدر وخاصني ناخد دوا بزاف.",
+    "answer": "خاصك تراجع طبيب مختص فالحساسية. العلاج كيتطلب متابعة.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Allergy and Immunology",
+    "article_title": "متابعة الحساسية والعلاج المناسب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [
+        "كيتوس"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "اللحكة شديدة بزاف حتى كتسبب نزول الدم بعد ما كنحك.",
+    "context_question": "اللحكة شديدة بزاف حتى كتسبب نزول الدم بعد ما كنحك.",
+    "answer": "يمكن تكون عندك جفاف. خاصك تستعمل شامبوان مرطب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحكة الشديدة والنزيف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "لحكة شديدة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حاساسيا خايبا فمنطقة السروال.",
+    "context_question": "عندي حاساسيا خايبا فمنطقة السروال.",
+    "answer": "يمكن تكون بسبب السمنة أو العرق. خاصك تحافظ على النظافة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية فمنطقة السروال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حرش ف رجلي و يدي ملي كانكون ناعس.",
+    "context_question": "عندي حرش ف رجلي و يدي ملي كانكون ناعس.",
+    "answer": "يمكن تكون حساسية من البعوض. خاصك دير اختبار حساسيات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص الحرش والحساسية للبعوض",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حرش ف رجلي و يدي"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش كاين شي سبب معروف للحساسية من الباراسيتيموس والماكلة لي ما كيتجنبش وما كياكلش؟",
+    "context_question": "واش كاين شي سبب معروف للحساسية من الباراسيتيموس والماكلة لي ما كيتجنبش وما كياكلش؟",
+    "answer": "خاصك تتجنب الباندول. باقي الأكلات عادي.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب الباندول عند الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "الدوا لي كيسبب الحساسية.",
+    "context_question": "الدوا لي كيسبب الحساسية.",
+    "answer": "أي دواء يمكن يسبب الحساسية. هاد الشي كيعتمد على جهاز المناعة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "الأدوية المسببة للحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي إرتيقا فيزيائية بسباب الحرارة و شمش.",
+    "context_question": "عندي إرتيقا فيزيائية بسباب الحرارة و شمش.",
+    "answer": "استعمل الما البارد والمضادات الحساسية. تجنب الحرارة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية للحرارة والشمس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو علاج الحساسية من الشوكولاتة؟",
+    "context_question": "عندي حساسية من الشوكولاتة",
+    "answer": "أحسن علاج هو تجنب الشوكولاتة نهائيا.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب الشوكولاتة عند الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية من الشوكولاتة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الزهور والبرد. شنو تنصحني؟",
+    "context_question": "عندي حساسية من الزهور والبرد",
+    "answer": "من الأفضل تبقى فالأماكن المغلقة وتستعمل مضادات الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب البرد والأماكن المفتوحة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية من الزهور",
+        "حساسية من البرد"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية جلدية ودرنا تصوير بالرنين. شنو ندير؟",
+    "context_question": "عندي حساسية جلدية وعملت تصوير بالرنين",
+    "answer": "مضادات الهيستامين كتعطي نتائج مزيانة فالحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية الجلدية بالرنين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية جلدية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [
+        "تصوير بالرنين"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الربو التحسسي. واش التدخين كيأثر عليا أكثر؟",
+    "context_question": "عندي الربو التحسسي وأريد معرفة إذا التدخين يؤثر عليه أكثر",
+    "answer": "نعم، التدخين كيأثر على الربو ديالك بشكل كبير.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تأثير التدخين على الربو التحسسي",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الربو التحسسي"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو ندير مع دري عندو حساسية من الحليب؟",
+    "context_question": "دري عندو حساسية من الحليب",
+    "answer": "خاصو يتجنب الحليب ويستعمل بدائل مناسبة.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب الحليب عند الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية من الحليب"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي سعال جاف فشتاء و الطبيب قال عندي حساسية البرد. شنو ندير؟",
+    "context_question": "عندي سعال جاف في الشتاء وطبيبي قال أنني عندي حساسية للبرد",
+    "answer": "خاصك تتجنب البرد وتستعمل مضادات الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج السعال الجاف في الشتاء",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سعال جاف",
+        "حساسية البرد"
+      ],
+      "medical_field": [
+        "الجهاز التنفسي"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو علاج الحساسية؟",
+    "context_question": "ما هو علاج الحساسية؟",
+    "answer": "العلاج هو تجنب المسبب. ممكن نعرفو المسبب عن طريق الفحص.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "طرق علاج الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية كبيرة وكنعطس وكنحس بالألم.",
+    "context_question": "عندي حساسية كبيرة مع عطس وألم",
+    "answer": "خاصنا نديرو تحليل حساسية باش نعرفو شنو هوما المسببات. يمكن تكون الماكلة أو الغبار.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص وعلاج الحساسية الشديدة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "عطس",
+        "ألم"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "كيفاش نعرفو واش الدراري عندو حساسية من الشمس؟",
+    "context_question": "كيف نعرف إذا الأطفال لديهم حساسية من الشمس؟",
+    "answer": "إذا كانت المنطقة حمرا وسخونة ومضلمة ملي كيتلمسو، هادي علامة على الحساسية. في الحالات الخطيرة، كيبداو البثور.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "كيفية معرفة حساسية الأطفال للشمس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حمرا",
+        "سخونة",
+        "بثور"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "خديت دوا ديال المضادات الحيوية وخرجت حساسية فالمناطق التناسلية، شنو ندير؟",
+    "context_question": "أخذت مضادات حيوية وظهرت لدي حساسية في المناطق التناسلية، ماذا أفعل؟",
+    "answer": "استعملي مضاد هيسامين وكورتيزون موضعي. خاصك دير تحليل حساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية بعد المضادات الحيوية",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضادات حيوية"
+      ],
+      "sympt": [
+        "حساسية",
+        "وجع"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالعين وكنحس بالألم.",
+    "context_question": "عندي حساسية فالعين وكنحس بالألم.",
+    "answer": "خاصك تشوف الضغط ديال العين.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية العين والألم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "ألم"
+      ],
+      "medical_field": [
+        "طب العيون"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من زيت النمل البيض.",
+    "context_question": "عندي حساسية من زيت النمل البيض.",
+    "answer": "خاصك توقف استعمال الزيت والسخونة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "التوقف عن استخدام زيت النمل الأبيض",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ولدي عندو حساسية من الحليب.",
+    "context_question": "ولدي عندو حساسية من الحليب.",
+    "answer": "خاصنا نديرو اختبار الحساسية للماكلة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "اختبار حساسية الحليب عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الغبرة ديال الطياب.",
+    "context_question": "عندي حساسية من الغبرة ديال الطياب.",
+    "answer": "عافاك تحقق من الحساسية ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية الغبار من الطياب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من البيض.",
+    "context_question": "عندي حساسية من البيض.",
+    "answer": "خاصك تتجنب البيض والاعتدال هو أهم علاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب البيض وعلاج الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية و الطبيب عطاني الكورتيزون، ولكن بدات تظهر أعراض أخرى. كاين شي كريم يعاونني؟",
+    "context_question": "عندي حساسية و الطبيب عطاني الكورتيزون، ولكن بدات تظهر أعراض أخرى.",
+    "answer": "خاصنا نديرو تحليل هرمونات باش نعرفو السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "فحص الهرمونات عند الحساسية والأعراض الأخرى",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "كورتيزون"
+      ],
+      "sympt": [
+        "حساسية",
+        "أعراض أخرى"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [
+        "تحليل هرمونات"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "مشيت لمستشفى وشميت ريحة غريبة، وبدات كانعرق وكنحس بغثيان. شنو هادشي؟",
+    "context_question": "مشيت لمستشفى وشميت ريحة غريبة، وبدات كانعرق وكنحس بغثيان.",
+    "answer": "غالبا هادشي نفسي.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "التعامل مع الحساسية النفسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "عرق",
+        "غثيان"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ولدي عندو حساسية و حبوب فالجهة اليمنى. الطبيب قال هيربس زوستر، شنو خاصني ندير؟",
+    "context_question": "ولدي عندو حساسية و حبوب فالجهة اليمنى.",
+    "answer": "خاصك تتابع مع طبيب الجلد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "متابعة حساسية الجلد عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "حبوب"
+      ],
+      "medical_field": [
+        "الجلد"
+      ],
+      "disease": [
+        "هيربس زوستر"
+      ],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الحساسية الموسمية و الحكة فالأنف. شنو العلاج؟",
+    "context_question": "عندي الحساسية الموسمية و الحكة فالأنف.",
+    "answer": "استعمل مرطب للأنف بحال موميتازون مرتين فالنهار لمدة 3 شهور.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "استخدام مرطب الأنف لعلاج الحساسية الموسمية",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "موميتازون"
+      ],
+      "sympt": [
+        "حكة",
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الغبرة و الشجر. واش كاين علاج نهائي؟",
+    "context_question": "عندي حساسية من الغبرة و الشجر.",
+    "answer": "نعم، كاين علاج مناعي إلا حددنا السبب الرئيسي للحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "العلاج المناعي لحساسية الغبار والأشجار",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فجسمي وخاصني ناخد الدوا، ولكن ملي كيسالي العلاج، الحساسية كترجع. شنو ندير؟",
+    "context_question": "عندي حساسية وخاصني ناخد الدوا لكن الحساسية كترجع",
+    "answer": "خاصك تعرف السبب ديال الحساسية باش تقدر تمنعها. دير اختبارات جلدية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية والحكة الجلدية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية بين الكاحلين ديالي على شكل خاتم صغير واخا لونو كحل ودايرة ليا وجع قاتل.",
+    "context_question": "عندي حساسية بين الكاحلين ديالي على شكل خاتم صغير وكيدير ليا وجع قاتل",
+    "answer": "يمكن تكون بسبب الرطوبة أو احتكاك. خاصك تلبس قطن 100%.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحساسية بين الكاحلين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الحوايج لي كتسبب لي الحساسية فالصدر.",
+    "context_question": "عندي حساسية من الحوايج لي كتسبب لي الحساسية فالصدر",
+    "answer": "كاين بزاف د الأسباب، بحال حبوب اللقاح أو شعر الحيوانات. خاصك تعرف السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أنواع الحساسية في الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "علاج الحساسية الحرارية عند طبيب الجلدية.",
+    "context_question": "علاج الحساسية الحرارية",
+    "answer": "خاصك تشاور طبيب مختص فالحساسية. يمكن تحتاج مهدئ أو علاج آخر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية الحرارية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "واش الحساسية تقدر تزيد تتحسن لشي حاجة خايبة أكثر؟",
+    "context_question": "واش الحساسية تقدر تزيد أو تتحسن",
+    "answer": "نعم، الحساسية ممكن تتطور حسب الحالة. خاصك تراقب الأعراض ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تطور الحساسية وتحسنها",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فاليدي و الصدر.",
+    "context_question": "عندي حساسية فاليدي و الصدر",
+    "answer": "خاصك تعرف السبب ديال الحساسية باش تعرف شنو تدير. مرطب بلا عطري و كريم إليكا كيساعدو بزاف.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية في اليد والصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو أحسن علاج للحساسية من الحرارة؟",
+    "context_question": "أحسن علاج للحساسية من الحرارة",
+    "answer": "خاصنا نحيدو الحرارة بالمبردات. من بعد نقدمو علاج مناسب للحساسية بالمضادات.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية من الحرارة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالرجلين وكتشبه الحروق.",
+    "context_question": "عندي حساسية فالرجلين وكتشبه الحروق",
+    "answer": "الوصف ما كيعكس الحساسية، خاصك تمشي للطبيب يدير لك تيست.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص الحساسية في الرجلين",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "حروق"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من السمك وكنحس بحكة.",
+    "context_question": "عندي حساسية من السمك وكنحس بحكة",
+    "answer": "خاصك تتجنب السمك وتدير تحليل الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية من السمك",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "حكة"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية جلدية وظهرت ليا انتفاخات.",
+    "context_question": "عندي حساسية جلدية وظهرت ليا انتفاخات",
+    "answer": "خاصك تمشي للطبيب الجلدية باش يعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية الجلدية والانتفاخات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "انتفاخات"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الدم وكيجرحو جسمي. واش خاصني نمشي للسبيطار؟",
+    "context_question": "عندي حساسية من الدم وكيجرحو جسمي",
+    "answer": "خاصك تمشي عند طبيب باش يدير لك تحاليل الدم.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تحاليل الدم لحساسية الدم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "جرح"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية كتشبه لقصة الناموسة. شنو العلاج؟",
+    "context_question": "عندي حساسية كتشبه لقصة الناموسة",
+    "answer": "يمكن تكون حساسية من الحيوانات أو البراغيث. خاصك تراقب الوضع.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أنواع الحساسية كالناموسة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الجمبري. شنو ندير؟",
+    "context_question": "عندي حساسية من الجمبري",
+    "answer": "خاصك تبعد على الجمبري نهائياً.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تجنب الجمبري عند الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "بنتي عندها حساسية من حليب البقر. شنو ندير باش نمنعها من الغازات؟",
+    "context_question": "بنتي عندها حساسية من حليب البقر وكتعاني من الغازات",
+    "answer": "عطيها حليب مخلط بالبروتين ديال الحليب كامل أو حليب اللوز.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية حليب البقر عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "غازات",
+        "انتفاخ"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "فقت بحكة فالجسم كامل وبدات كتوجع وكتنفخ، واش هادشي خطير؟",
+    "context_question": "فقت بحكة فالجسم كامل وبدات كتوجع وكتنفخ",
+    "answer": "يمكن تكون عندك حساسية، خاصك تمشي للطبيب باش يشوف الحالة ديالك. ما تخافش، كاينين حلول.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص الحساسية والحكة الجلدية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "وجع",
+        "انتفاخ"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالجسم وكتبان حبوب، واش هادشي خطير؟",
+    "context_question": "عندي حساسية فالجسم وكتبان حبوب",
+    "answer": "يمكن تكون حساسية خفيفة، ولكن خاصك تشوف طبيب. هو اللي يقدر يحدد الحالة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الجسم والحبوب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "احمرار",
+        "حبوب"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من المنظفات وكتوجعني، شنو ندير؟",
+    "context_question": "عندي حساسية من المنظفات وكتوجعني",
+    "answer": "خاصك تبعد عن المنظفات واستعمل صابون خفيف. دير كريم مرطب للجلد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية المنظفات والجلد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "وجع"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من البطاطا، واش كاين علاج؟",
+    "context_question": "عندي حساسية من البطاطا",
+    "answer": "خاصك دير تحليل حساسية الأطعمة. يمكن تكون عندك حساسية من البطاطا.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية البطاطا",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية موسمية فالعينين، شنو ندير؟",
+    "context_question": "عندي حساسية موسمية فالعينين",
+    "answer": "يمكن تاخد مضادات الهيستامين. خاصك تمشي للطبيب باش يحدد العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية العين الموسمية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "التهاب العينين"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية تحت الشفايف، شنو ندير؟",
+    "context_question": "عندي حساسية تحت الشفايف",
+    "answer": "يمكن يكون جفاف أو حساسية من شي فواكه. استعمل كريم مرطب مناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية تحت الشفاه",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "احمرار",
+        "تقشير"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الحشيش و الطبيب قال هادشي طبيعي. شنو رأيكم؟",
+    "context_question": "عندي حساسية من الحشيش",
+    "answer": "خاصك دير فحص طبي وتحاليل دم.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية الحشيش",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فاليد و استعملت كريم هيدروكورتيزون. واش غادي يفيدني؟",
+    "context_question": "عندي حكة فاليد",
+    "answer": "خاص نعرفو السبب ديال الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تحديد سبب حكة اليد",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "هيدروكورتيزون"
+      ],
+      "sympt": [
+        "حكة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي ولد عندو حساسية الحليب. كيفاش نعرف واش عندو حساسية أخرى؟",
+    "context_question": "عندي ولد عندو حساسية الحليب",
+    "answer": "دير تيست ديال الحساسية ديال الماكلة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية الحليب عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [
+        "تيست ديال الحساسية"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية جلدية و استعملت لوشن و جاني رد فعل. خاصني ندير فحوصات؟",
+    "context_question": "عندي حساسية جلدية",
+    "answer": "نعم، خاصك دير تحاليل بحال اختبار مستوى الإي جي.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص الحساسية الجلدية",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "لوشن"
+      ],
+      "sympt": [
+        "حساسية جلدية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [
+        "اختبار مستوى الإي جي"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من السمك و كليت حوت. شنو خاصني ندير؟",
+    "context_question": "عندي حساسية من السمك",
+    "answer": "استعمل مضادات الهيستامين.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية السمك",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضادات الهيستامين"
+      ],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فالنّيف وعطس بزاف. واش خاصني نعالج هاد الشي؟",
+    "context_question": "عندي حكة فالنّيف وعطس",
+    "answer": "يمكن عندك حساسية، ولكن خاصك تمشي عند طبيب الأذن والحنجرة باش يتأكد.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية الأنف والعطس",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "عطس"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "من بعد ما كليت التومة، حسيت بالسخانة وجع الراس. شنو السبب؟",
+    "context_question": "من بعد ما كليت التومة، حسيت بالسخانة وجع الراس",
+    "answer": "يمكن تكون حساسية من الثوم أو رد فعل على الحرق. خاصك تراقب الأعراض ديالك.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الثوم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "سخانة",
+        "وجع الراس"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فالأذن اليسرى وكنحس بالزهر. واش عندي حساسية؟",
+    "context_question": "عندي حكة فالأذن اليسرى وكنحس بالزهر",
+    "answer": "خاصك تاخد دوا ديال الهيستامين، وضروري تمشي عند طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حكة الأذن واحتقان الجلد",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضاد الهيستامين"
+      ],
+      "sympt": [
+        "حكة",
+        "الزهر"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي عطاس واحتقان فالنّف و حكة فالعين. واش يمكن تعطيني وصفة؟",
+    "context_question": "عندي عطاس واحتقان فالنّف و حكة فالعين",
+    "answer": "خاصك تاخد مضاد الهيستامين جوج مرات فالنهار، ولكن من الأفضل تمشي للطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الأنف والعين",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "مضاد الهيستامين"
+      ],
+      "sympt": [
+        "عطاس",
+        "احتقان",
+        "حكة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من السمسم وكنعاني من حبوب فالفم. شنو ندير؟",
+    "context_question": "عندي حساسية من السمسم وكنعاني من حبوب فالفم",
+    "answer": "خاصك تمشي عند طبيب داخلي باش يدير لك اختبارات الأكل.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية السمسم والفم",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حبوب فالفم"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [
+        "اختبارات الأكل"
+      ],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالصيف، شنو ندير؟",
+    "context_question": "عندي حساسية فالصيف",
+    "answer": "خاصك تستعمل مضادات الهيستامين. إذا كانت الحالة خطيرة، خاصك تمشي للطبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الصيف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الحليب، واش غادي تزول البقعة؟",
+    "context_question": "عندي حساسية من الحليب",
+    "answer": "يمكن تكون عندك حساسية للحليب، خاصك دير تحليل. البقعة يمكن تزول مع الوقت.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "حساسية الحليب وكيفية التعامل معها",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالصدر، شنو ندير؟",
+    "context_question": "عندي حساسية فالصدر",
+    "answer": "خاصك تمشي للطبيب باش يشوف الحالة. يمكن تحتاج دوا آخر.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية الربيع من سنين، جربت بزاف د الدوا وما نفعونيش.",
+    "context_question": "عندي حساسية الربيع من سنين",
+    "answer": "خاصك تشوف طبيب باش يحدد لك العلاج المناسب. الحساسية كيمكن تعالج بطرق مختلفة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الربيع المزمنة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية الربيع"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية مزمنة وكنستعمل دوا ميفلازون، ولكن كنحس بالضيق فالتنفس.",
+    "context_question": "عندي حساسية مزمنة وكنستعمل دوا ميفلازون",
+    "answer": "خاصك دير تحاليل باش تعرف شنو السبب الحقيقي. الطبيب غادي يقدر يحدد لك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص وعلاج الحساسية المزمنة",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "ميفلازون"
+      ],
+      "sympt": [
+        "ضيق فالتنفس"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة خفيفة فالجسم من 25 يوم، جربت دوا الهيستامين وما نفعنيش.",
+    "context_question": "عندي حكة خفيفة فالجسم من 25 يوم",
+    "answer": "خاص الطبيب يعرف السبب ويدير تحاليل شاملة. هاد الشي غادي يساعدك فالعلاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تحديد سبب الحكة الخفيفة بالجسم",
+    "entities": {
+      "age": [],
+      "medicament": [
+        "الهيستامين"
+      ],
+      "sympt": [
+        "حكة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فالبلاصة لي كتضرني من 3 شهور، وكتعاود تظهر.",
+    "context_question": "عندي حكة فالبلاصة لي كتضرني من 3 شهور",
+    "answer": "يمكن تكون بسبب الجفاف. خاصك تشوف طبيب باش يحدد لك العلاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحكة المزمنة بالبشرة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "جفاف"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة وجروح فمناطق حساسة، وكيجيني من النعاس.",
+    "context_question": "عندي حكة وجروح فمناطق حساسة",
+    "answer": "خاصك دير تحليل ديال السموم فالبول. هاد الشي غادي يساعدك تعرف واش كاين شي مرض.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص الحكة والجروح بالمناطق الحساسة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "جروح"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي صداع خفيف وكنحس بالتعب، الطبيب قال عندي صداع نصفي.",
+    "context_question": "عندي صداع خفيف وكنحس بالتعب",
+    "answer": "الحساسية ديال النيف كتسبب ليك صداع. خاصك تشوف الطبيب باش يعالج الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج صداع الحساسية بالأنف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صداع",
+        "تعب"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة كبيرة من عام، جربت كريمات وما نفعونيش.",
+    "context_question": "عندي حكة كبيرة من عام",
+    "answer": "خاصك تشوف طبيب باش يحدد لك السبب ويعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحكة المزمنة بالبشرة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الحرارة. شنو الحل؟",
+    "context_question": "عندي حساسية من الحرارة",
+    "answer": "يمكن تحتاج مضادات الهيستامين. استاشر طبيب إذا كانت الحالة خطيرة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الحرارة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي بنت عندها ست شهور وعندها الكزيمة. شنو العلاج؟",
+    "context_question": "عندي بنت عندها ست شهور وعندها الكزيمة",
+    "answer": "استعمل كريم مرطب بحال بيولان وسيتافيل. استاشر طبيب إذا كانت الحالة صعيبة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الكزيما عند الأطفال الرضع",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "الكزيمة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالبشرة كيبان غير فالأيدين ورجلي وكتكون حمرة وكتختفي.",
+    "context_question": "عندي حساسية فالبشرة كيبان غير فالأيدين ورجلي وكتكون حمرة وكتختفي",
+    "answer": "خاصك تمشي للطبيب باش يعرف السبب. هاد الحالة ممكن تكون حساسية مزمنة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص وعلاج الحساسية المزمنة بالبشرة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية فالبشرة",
+        "حمرة"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "خويا عندو حساسية من الحليب ومشتقاتو.",
+    "context_question": "خويا عندو حساسية من الحليب ومشتقاتو",
+    "answer": "خاصكم تتبعو نظام غذائي دقيق وتجنبوا الماكلة اللي كتسبب الحساسية. عافاك شاور طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الحليب ومشتقاته",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية من الحليب"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية جلدية هادي 10 سنين وبدات كتتحسن.",
+    "context_question": "عندي حساسية جلدية هادي 10 سنين وبدات كتتحسن",
+    "answer": "خاصك تمشي عند طبيب الجلد. يمكن تكون عندك كزيما.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية الجلدية المزمنة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية جلدية"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "شنو هو السبب ديال الحساسية عند الدراري؟",
+    "context_question": "شنو هو السبب ديال الحساسية عند الدراري",
+    "answer": "الحساسية عند الدراري كتكون غالبا بسبب عوامل بيئية بحال الغبار أو الروائح. خاص استشارة طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحساسية عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "تهيّج فالحلق",
+        "سعال"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فالساق ديالي تحت الركبة.",
+    "context_question": "عندي حكة فالساق ديالي تحت الركبة",
+    "answer": "يمكن تكون أكزيما. خاصك ترطيب المنطقة وتجنب الكورتيزون.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحكة تحت الركبة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حبوب صغار تحت يدي وولّيت فكل بلاصة.",
+    "context_question": "عندي حبوب صغار تحت يدي وولّيت فكل بلاصة",
+    "answer": "يمكن تكون عدوى فيروسية، ولكن غالبا كيتعالج بوحدو. خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحبوب تحت اليد",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حبوب"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من بعض الماكلة وكنعاني من ألم فكرشي.",
+    "context_question": "عندي حساسية من بعض الماكلة وكنعاني من ألم فكرشي",
+    "answer": "الألم ممكن يكون بسبب التهاب الأمعاء. خاصك تشوف طبيب.",
+    "language": "Moroccan Darija",
+    "urgency": "High",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج ألم البطن بسبب الحساسية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "ألم فكرشي"
+      ],
+      "medical_field": [
+        "الأمراض الهضمية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية للپيست ديال الفطريات.",
+    "context_question": "عندي حساسية للپيست ديال الفطريات",
+    "answer": "خاصك تشوف طبيب إذا كانت الأعراض مستمرة. يمكن تحتاج تغيير الدواء.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية للفطريات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "صداع"
+      ],
+      "medical_field": [
+        "الأمراض الجلدية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الكحة والتهاب فالحلق هاد الصباح.",
+    "context_question": "عندي الكحة والتهاب فالحلق",
+    "answer": "يمكن تكون عندك حساسية من شي حاجة. خاصك تشوف طبيب باش يحدد لك العلاج.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج السعال والتهاب الحلق",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "كحة",
+        "التهاب فالحلق"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حكة فكلشي وديما، وديالي عامرة بالندوب.",
+    "context_question": "عندي حكة فكلشي وديما، وديالي عامرة بالندوب",
+    "answer": "خاصك تشوف طبيب باش يعرف السبب ويعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحكة المستمرة والندبات",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة",
+        "ندوب"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من القطن وشي حوايج مضايقاني. ورم كبير فالصدر.",
+    "context_question": "عندي حساسية من القطن وشي حوايج مضايقاني. ورم كبير فالصدر",
+    "answer": "خصك تبتعد على الصوف والقطن. استاشر طبيب باش يعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية للقطن والصوف",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "ورم"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية جلدية، شنو العلاج؟",
+    "context_question": "عندي حساسية جلدية",
+    "answer": "الحساسية الجلدية كتحتاج علاج بالكورتيزون. استاشر طبيب باش يحدد لك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية الجلدية",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية جلدية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالجسم بعد ما وقفت الدوا. شنو السبب والعلاج؟",
+    "context_question": "عندي حساسية فالجسم بعد ما وقفت الدوا",
+    "answer": "كاين بزاف ديال الأسباب، خاصك تمشي لطبيب باش يدير لك الفحص ويعرف السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحساسية بعد وقف الدواء",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية",
+        "حكاك"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "بنتي عندها 10 سنين وعندها حساسية. شنو العلاج؟",
+    "context_question": "بنتي عندها 10 سنين وعندها حساسية",
+    "answer": "خاصها تراجع طبيب مختص باش يشوف الحالة ويعطيها العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الأطفال",
+    "entities": {
+      "age": [
+        "10 سنين"
+      ],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية مزمنة، واش خاصني ندير فحوصات أخرى؟",
+    "context_question": "عندي حساسية مزمنة",
+    "answer": "من الأفضل تراجع طبيب مختص باش يشوف نتائج التحاليل ويعطيك النصيحة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية المزمنة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية مزمنة"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ملي تلدغني نملة، كيبان احمرار. شنو هاد الشي؟",
+    "context_question": "ملي تلدغني نملة، كيبان احمرار",
+    "answer": "يمكن تكون حساس للحشرات. حاول تتجنب قرصات الحشرات.",
+    "language": "Moroccan Darija",
+    "urgency": "Faible",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج احمرار الجلد بعد لدغة النمل",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "احمرار"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حبوب حمرا فالجسم بعد دوا ديال حب الشباب. شنو ندير؟",
+    "context_question": "عندي حبوب حمرا فالجسم بعد دوا ديال حب الشباب",
+    "answer": "خاصك تمشي لطبيب مختص باش يشوف الحبوب ويعطيك العلاج المناسب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحبوب بعد دواء حب الشباب",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حبوب حمرا"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية فالمناطق الحساسة. شنو السبب؟",
+    "context_question": "عندي حساسية فالمناطق الحساسة",
+    "answer": "يمكن تكون الحساسية بسبب الكريمات. استاشر طبيب مختص.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج الحساسية في المناطق الحساسة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية من الغبار وكتجيني الوجع فالحلق.",
+    "context_question": "عندي حساسية من الغبار وكتجيني الوجع فالحلق.",
+    "answer": "يمكن تكون عندك حساسية أو ارتجاع معوي. خاصك تشوف طبيب الجهاز الهضمي أو طبيب مختص في الحساسية.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الأنف والحلق",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "وجع فالحلق"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي الحساسية فالنّيف والصدر.",
+    "context_question": "عندي الحساسية فالنّيف والصدر.",
+    "answer": "خاصك تعرف المادة اللي كتسبب الحساسية وتجنبها. يمكن تحتاج لحقن تحت الجلد باش تعرف السبب.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "أسباب الحساسية في الصدر",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "عندي حساسية ف اللسان ملي كناكلو شي حاجة حامضة.",
+    "context_question": "عندي حساسية ف اللسان ملي كناكلو شي حاجة حامضة.",
+    "answer": "خاصك تشوف طبيب باش يدير لك الفحوصات اللازمة. يمكن يكون عندك التهاب أو حساسية من بعض الأطعمة.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "تشخيص حساسية الأطعمة الحامضة",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حساسية ف اللسان"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  },
+  {
+    "question": "ولدي عندو حساسية من الجو وكتسبب ليه الحكة ف الأنف والأذن.",
+    "context_question": "ولدي عندو حساسية من الجو وكتسبب ليه الحكة ف الأنف والأذن.",
+    "answer": "خاصك توريه لطبيب مختص في الحساسية. يمكن يحتاج لدوا مضاد للهيستامين.",
+    "language": "Moroccan Darija",
+    "urgency": "Moyen",
+    "speciality": "Allergy and Immunology",
+    "article_title": "علاج حساسية الجو عند الأطفال",
+    "entities": {
+      "age": [],
+      "medicament": [],
+      "sympt": [
+        "حكة ف الأنف",
+        "احمرار العينين"
+      ],
+      "medical_field": [
+        "الحساسية"
+      ],
+      "disease": [],
+      "Test": [],
+      "Result": []
+    }
+  }
+]
