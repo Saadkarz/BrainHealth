@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.icliniq.com/qa/radiotherapy/is-there-any-side-effect-of-alcohol-after-radiotherapy",
+    "question": "I had radiotherapy. What side effects can alcohol cause?",
+    "context_question": "Hi doctor, Can a person take alcohol after radiotherapy?",
+    "question_patient": "Hi doctor, Can a person take alcohol after radiotherapy? Please assist. Thank you.",
+    "answer_doctor": "Hi, Welcome to icliniq.com. I understand your concern and will try to help you with it. There is no absolute contraindication for alcohol after radiotherapy . It all depends on which condition of radiotherapy is being given. Due to the underlying condition, the liver capacity may be decreased and compromised. In that scenario, the alcohol consumption may increase the liver load. I appreciate your trust in us and for giving me the chance to serve you. Our goal is to prioritize your health and help you according to your preferences and needs. Thank you.",
+    "specialty": "Radiotherapy",
+    "article_title": [
+      {
+        "title": "radiotherapy",
+        "link": "https://www.icliniq.com/articles/cancer/radiation-therapy-in-rare-tumor-types"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "url": "https://www.icliniq.com/qa/radiotherapy/is-there-any-way-to-prevent-eye-damage-during-radiotherapy-for-nose-cancer",
+    "question": "I have nose cancer. Can radiotherapy protect my eyesight?",
+    "context_question": "Hi doctor, I have nose cancer, so I am going to get radiotherapy. The doctor said that the radiation might touch the eye, which may lead to loss of vision and eye removal.",
+    "question_patient": "Hi doctor, I have nose cancer, so I am going to get radiotherapy. The doctor said that the radiation might touch the eye, which may lead to loss of vision and eye removal. Is there any other way to prevent this? Please help.",
+    "answer_doctor": "Hi, Welcome to icliniq.com. I have read your query; you have not given enough details, but from what I understand, you need to be given radiation to your nose. With conventional radiation, it is very difficult to save the eye, but we can try computerized radiation like IMRT (intensity-modulated radiation therapy) or VMAT (volumetric-modulated arc therapy) and try to save at least one eye to give good vision. Even with special techniques, it may not be possible to save the eye with 100 % certainty, but at least the chance of the eye being lost is much less than with conventional radiation. I do not know if IMRT is available in your country. Please let me know if I can assist you further. Thank you.",
+    "specialty": "Radiotherapy",
+    "article_title": []
+  },
+  {
+    "id": 3,
+    "url": "https://www.icliniq.com/qa/prostate-specific-antigen/what-are-the-chances-of-getting-prostate-cancer-with-low-psa-score",
+    "question": "Will I be at risk of prostate cancer with a low PSA of 2?",
+    "context_question": "Hello doctor, I just recently had magnetic resonance imaging (MRI). I wanted to get your opinion on it.",
+    "question_patient": "Hello doctor, I just recently had magnetic resonance imaging (MRI). I wanted to get your opinion on it. I am a 52-year-old with a genetic father who died of prostate cancer. My prostate specific antigen (PSA) scores have ranged from as high as 3 to as low as 2 in the past couple of years. My most recent PSA test was about a month ago and showed a reading of 2. I have been experiencing pain in the scrotum area, which my doctor suspects are due to central pain syndrome (CPS) without infection. I have found relief through pelvic exercises and quercetin. I had an MRI today and won't see the doctor until later in the week. About a year ago, I also had a free PSA reading of 29. Could you please provide your opinion on my MRI and your findings? Please help. Thank you.",
+    "answer_doctor": "Hi, Welcome to icliniq.com. I understand your concern. I will get back to you. I am unable to open the files you attached. I have asked for technical support. In the meanwhile, if you could resend the files or re-attach them, as well as contact support, it would be a great help. Sorry for the inconvenience. Ihope this helps. Thank you.",
+    "specialty": "Radiotherapy",
+    "article_title": []
+  },
+  {
+    "id": 4,
+    "url": "https://www.icliniq.com/qa/foot-pain/i-have-severe-foot-pain-kindly-review-my-x-ray",
+    "question": "Could running have caused severe foot pain?",
+    "context_question": "Hello doctor, Foot pain started 18 months ago after running. It has persisted, but the severity of pain depends on how active I am.",
+    "question_patient": "Hello doctor, Foot pain started 18 months ago after running. It has persisted, but the severity of pain depends on how active I am. Most recently, the pain has become more severe. Please review my X-ray. Please help. Thank you.",
+    "answer_doctor": "Hello, Welcome to icliniq.com. I understand your concern. Please send me the full X-ray which you have sent ( attachment removed to protect patient identity ). I would like to see the whole joint, like of talocalcaneal joint . I hope this helps. Thank you.",
+    "specialty": "Radiotherapy",
+    "article_title": [
+      {
+        "title": "talocalcaneal joint",
+        "link": "https://www.icliniq.com/articles/orthopedic-health/talocalcaneonavicular-joint"
+      }
+    ]
+  }
+]

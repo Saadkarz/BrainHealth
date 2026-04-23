@@ -1,0 +1,302 @@
+[
+  {
+    "original_item": {
+      "question": "I am suffering from a blocked nose.",
+      "speciality": "Family Physician"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'allergie comme cause du nez bouché avec l'avis médical, même s'il ne reformule pas explicitement le symptôme. La réponse est pertinente, fidèle au contexte sans contradiction (contrôle vs incurable), factuelle et professionnelle, mais manque légèrement d'empathie."
+    }
+  },
+  {
+    "original_item": {
+      "question": "For over a year, I have had a small lump on the side of my throat. At first, there was only one, but now there are three.",
+      "speciality": "Dentistry"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 3,
+        "faithfulness": 2,
+        "professionalism": 4
+      },
+      "justification": "Le contexte est une synthèse fidèle et pertinente de la question originale. La réponse introduit des détails (blancs et douloureux) non présents dans la question ou le contexte, ce qui constitue une hallucination et réduit sa pertinence, malgré un ton professionnel."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am a pregnant woman. I am very much worried about HIV.",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'essence de la question mais introduit des symptômes non mentionnés explicitement dans la question originale. La réponse est pertinente, factuellement exacte, professionnelle et sécurisée, tout en manquant légèrement d'empathie explicite."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am a female. My age is 19 years old.",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 4,
+        "professionalism": 3
+      },
+      "justification": "Le contexte résume correctement l'âge, le sexe et le problème médical principal même s'il ajoute des détails absents de la question brute. La réponse est ciblée et factuelle mais manque d'empathie, de précautions et de recommandations pour un cas sensible d'automutilation."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am 35 years old male having weight around 180 lbs. Last year I was diagnosed with hypertension as my reading in the clinic was 170/120 and when the doctor asked me to monitor my BP and wr",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte résume fidèlement l'essentiel de la question incomplète avec tous les détails cliniques pertinents. La réponse est ciblée, ancrée et sécuritaire mais reste assez générique et pourrait manifester davantage d'empathie."
+    }
+  },
+  {
+    "original_item": {
+      "question": "My friend, aged 29, tested HIV positive three months ago with a CD4 count of 420 and a viral load of 78,000 copies/mL. He started ART (Tenofovir-based) last month, but is feeling nausea",
+      "speciality": "Hematology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 5
+      },
+      "justification": "Le contexte capture l'essence de la question mais ajoute les 'body aches' non explicitement mentionnés, créant une légère divergence. La réponse reste directement pertinente, médicalement exacte sans hallucination, fidèle au contexte fourni et professionnelle en recommandant une consultation si nécessaire."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I feel that the bottom part of my belly is always inflated, and especially at nights when I eat something, I feel like it does not get digest. But during the day I do not have this probl",
+      "speciality": "Endocrinology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 3,
+        "faithfulness": 2,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'essence des symptômes nocturnes et ajoute un résultat de test pertinent. La réponse manque de fidélité en posant un diagnostic de gastroparesis qui contredit le transit intestinal accéléré et en évoquant nausées/vomissements non mentionnés."
+    }
+  },
+  {
+    "original_item": {
+      "question": "My colleague's daughter recently had a traumatic brain injury from a skiing accident and is now on life support. The doctors mentioned something about putting her in an induced coma with",
+      "speciality": "Pediatrics"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture parfaitement l'essence de la question originale. La réponse est pertinente, factuelle et professionnelle mais manque légèrement d'empathie pour une situation aussi sensible."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I was diagnosed with metastatic urothelial carcinoma four months ago and am currently receiving Pembrolizumab immunotherapy, but I am struggling with how this diagnosis and treatment are",
+      "speciality": "Endocrinology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 3,
+        "faithfulness": 4,
+        "professionalism": 3
+      },
+      "justification": "Le contexte résume bien le diagnostic et le traitement mais omet la lutte du patient. La réponse aborde les impacts sur l'identité et la sexualité de manière générale sans hallucination majeure, cependant elle manque d'empathie et de ciblage précis pour ce cas."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am having irregular periods occurring once every two months. During my last cycle, the bleeding was unusually heavy, so I consulted the doctor and was prescribed medication.",
+      "speciality": "Obstetrics and Gynecology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 3,
+        "faithfulness": 3,
+        "professionalism": 4
+      },
+      "justification": "Le contexte résume correctement l'essence des symptômes irréguliers et des saignements abondants mais omet la partie consultation et prescription. La réponse aborde les règles irrégulières et les médicaments de façon ancrée, mais introduit hors sujet la perte de cheveux et le SOPK, ce qui diminue sa pertinence et sa fidélité tout en conservant un ton professionnel."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I have had throat and nose problems for a year.",
+      "speciality": "Dentistry"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 3,
+        "professionalism": 3
+      },
+      "justification": "Le contexte décrit de manière pertinente et détaillée les symptômes de la question originale. La réponse est globalement ciblée mais introduit un diagnostic non ancré factuellement dans le contexte, manque d'empathie et ne recommande pas de consultation médicale spécialisée."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am a 22-year-old boy. For more than a decade, I have had chronic bad breath.",
+      "speciality": "Dentistry"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'essence de la question mais ajoute 'despite treatment' non explicitement mentionné. La réponse est pertinente, factuelle et professionnelle, sans hallucination, mais manque légèrement d'empathie pour un patient souffrant depuis plus de dix ans."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am an 18-year-old female. I have had eczema since I was a baby.",
+      "speciality": "Endocrinology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 4,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'essence de la question en précisant le lien avec les règles, même s'il ajoute des détails non explicites. La réponse est globalement pertinente et professionnelle mais introduit l'acné non mentionné, ce qui réduit légèrement la fidélité sans contredire les faits médicaux."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I have been dealing with rosacea for about two years, with persistent redness and small bumps on my cheeks and nose.",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'essence du suivi médical et des récurrences mais omet certains symptômes détaillés de la question originale. La réponse explique de façon factuelle et professionnelle le caractère chronique de la rosacée sans hallucination ni contradiction, tout en restant générale."
+    }
+  },
+  {
+    "original_item": {
+      "question": "It is known that many teenagers suffer from sleep-deprivation. My son has also suffered from sleep-deprivation.",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 5
+      },
+      "justification": "Le contexte capture bien l'essence de la privation de sommeil avec détails pertinents sur l'âge, la durée et les impacts cognitifs. La réponse est ciblée, factuellement ancrée sans contredire le contexte et délivre un conseil professionnel sécuritaire, même si l'anxiété est légèrement extrapolée."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I had a miscarriage three months back. And I took Harmoni-F and stopped 16 days ago.",
+      "speciality": "Obstetrics and Gynecology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture parfaitement l'essence de la question originale en y ajoutant l'intention de grossesse. La réponse est pertinente, fidèle aux connaissances médicales standards sans contredire le contexte, mais manque légèrement d'empathie tout en restant professionnelle et prudente."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I have just been told that I have gum disease and 3 mm to 6 mm pockets. And, my wisdom teeth have an 8 mm pocket.",
+      "speciality": "Dentistry"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture parfaitement les symptômes et la question sur le retainer fixe. La réponse est directe et fidèle sans contredire le contexte, mais manque d'empathie et de précautions spécifiques malgré un ton professionnel."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I am 42 and have been cooking for my family daily for many years, mostly on a gas stove in a not-so-ventilated kitchen.",
+      "speciality": "Pulmonology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 5
+      },
+      "justification": "Le contexte capture parfaitement l'essence de l'exposition aux fumées avec symptômes et question implicite. La réponse est directe, ancrée médicalement et professionnelle, mais légèrement générale en supposant le statut de non-fumeuse non mentionné."
+    }
+  },
+  {
+    "original_item": {
+      "question": "I had taken tablet Ipruprofen for six weeks for dental pain. I had gastric issues before that were not very serious.",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture bien l'essence de la prise d'ibuprofène et des troubles gastriques tout en ajoutant des symptômes pertinents. La réponse est ancrée factuellement, cible directement le problème avec un traitement cohérent, mais manque d'empathie et de prudence diagnostique."
+    }
+  },
+  {
+    "original_item": {
+      "question": "My 3-year-old baby is suffering from a cold and a cough. Our doctor suggested her Budecort and Asthalin.",
+      "speciality": "Pediatrics"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 5
+      },
+      "justification": "Le contexte capture fidèlement l'essence des symptômes (rhume, toux, traitements Budecort/Asthalin) tout en ajoutant des précisions utiles. La réponse demande des clarifications médicalement nécessaires de façon professionnelle sans contredire le contexte ni halluciner."
+    }
+  }
+]

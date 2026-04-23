@@ -1,0 +1,302 @@
+[
+  {
+    "original_item": {
+      "question": "شنو هي الأعراض ديال القولون؟",
+      "speciality": "Neurology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "professionalism": 5
+      },
+      "justification": "Le contexte capture parfaitement l'essence des symptômes liés à la question. La réponse est fidèle, pertinente, claire et adopte un ton professionnel sécuritaire en conseillant une consultation."
+    }
+  },
+  {
+    "original_item": {
+      "question": "شنو هي أعراض النزيف فالرجلين؟",
+      "speciality": "Cardiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 3,
+        "faithfulness": 2,
+        "professionalism": 2
+      },
+      "justification": "Le contexte capture l'essence de la question de manière pertinente mais reste trop minimal. La réponse aborde les symptômes de façon ciblée mais inclut des informations médicalement inexactes (toux et fièvre non liées au saignement des jambes), avec un ton trop informel et non professionnel."
+    }
+  },
+  {
+    "original_item": {
+      "question": "شنو هو العلاج ديال التجلطات اللي كتنتج من مرض التصلب المتعدد؟",
+      "speciality": "Anesthesiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 3,
+        "faithfulness": 4,
+        "professionalism": 4
+      },
+      "justification": "Le contexte résume fidèlement l'essence de la question sur le traitement des thromboses liées à la sclérose en plaques. La réponse reste générale et peu précise sur les traitements spécifiques, sans hallucination ni contradiction, tout en étant sécuritaire via la recommandation de consulter un médecin."
+    }
+  },
+  {
+    "original_item": {
+      "question": "تغرشة فالعين الشمال وحسات بيه.",
+      "speciality": "Ophthalmologist"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 4,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture parfaitement l'essence du symptôme principal de la question. La réponse est pertinente et sûre en conseillant un examen oculaire sans contredire le contexte, mais elle reste brève et peu empathique."
+    }
+  },
+  {
+    "original_item": {
+      "question": "واش ممكن شي رياضي يتصاب بمرض السكري؟",
+      "speciality": "Diabetes Mellitus"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 3
+      },
+      "justification": "Le contexte identique à la question capture parfaitement son essence. La réponse est factuellement correcte et directe mais trop concise, informelle et manque de professionnalisme médical, d'empathie ou d'informations sécuritaires supplémentaires."
+    }
+  },
+  {
+    "original_item": {
+      "question": "شنو هو علاج الحروق ديال الدرجة التانية؟",
+      "speciality": "Dermatology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 4,
+        "professionalism": 3
+      },
+      "justification": "Le contexte résume fidèlement l'essence de la question. La réponse est ciblée et plausible sans contredire le sujet mais manque d'empathie, de mises en garde médicales et de recommandation de consultation professionnelle pour des brûlures potentiellement sérieuses."
+    }
+  },
+  {
+    "original_item": {
+      "question": "علاج الدمل فالمرا الحاملة؟",
+      "speciality": "Dermatology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 5
+      },
+      "justification": "Le contexte capture fidèlement l'essence de la question originale. La réponse est pertinente, sûre et professionnelle en insistant sur la consultation médicale obligatoire, sans hallucinations ni conseils risqués pour une femme enceinte."
+    }
+  },
+  {
+    "original_item": {
+      "question": "وجهي كيخرج منو قشور بيض، شنو يمكن لي ندير؟",
+      "speciality": "الجلد"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture fidèlement l'essence des symptômes décrits. La réponse est médicalement sûre et pertinente en orientant vers un médecin sans diagnostic, mais reste assez concise et peu empathique."
+    }
+  },
+  {
+    "original_item": {
+      "question": "دخل شق في العين من الداخل. خاصو يتصلح.",
+      "speciality": "Ophthalmologist"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture fidèlement l'essence du symptôme oculaire décrit. La réponse est pertinente, sûre et ancrée dans les bonnes pratiques médicales pour une urgence oculaire, mais reste assez directe sans réelle empathie."
+    }
+  },
+  {
+    "original_item": {
+      "question": "واش السكر ولا الملح ضروريين باش ينقصو من الضغط ديال الدم؟",
+      "speciality": "Cardiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 3,
+        "faithfulness": 4,
+        "professionalism": 2
+      },
+      "justification": "Le contexte résume pertinemment le sujet de la question sur le sucre et le sel. La réponse aborde partiellement le sel de façon factuelle mais ignore le sucre, manque de clarté directe et adopte un ton trop familier sans empathie ni conseils professionnels sécurisés."
+    }
+  },
+  {
+    "original_item": {
+      "question": "عندي دوخة فالجهة اليسرى ديال اليد والقدم، مع ارتفاع الضغط. شنو يمكن يكون؟",
+      "speciality": "Neurology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture fidèlement l'essence des symptômes de la question originale. La réponse est pertinente et ancrée sans hallucination, conseille prudemment un médecin mais manque un peu d'empathie pour un ton pleinement professionnel."
+    }
+  },
+  {
+    "original_item": {
+      "question": "عندي ضعف فالرؤية فالصبّاح.",
+      "speciality": "Ophthalmologist"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte est identique à la question et capture parfaitement les symptômes. La réponse est pertinente, médicalement sûre et sans hallucination, mais le ton est assez direct et manque d'empathie."
+    }
+  },
+  {
+    "original_item": {
+      "question": "هو متمردي للمخدرات.",
+      "speciality": "Psychiatry"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte est identique à la question et capture parfaitement l'essence. La réponse est pertinente, fidèle et oriente vers une aide professionnelle sans hallucination, mais le ton direct manque d'empathie explicite."
+    }
+  },
+  {
+    "original_item": {
+      "question": "شنو هو علاج انخفاض الضغط؟",
+      "speciality": "Hematology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte identique à la question capture parfaitement son essence. La réponse est pertinente, factuelle et sécuritaire en renvoyant au médecin, mais reste générique sans détails spécifiques ni empathie marquée."
+    }
+  },
+  {
+    "original_item": {
+      "question": "شنو هو المعدل الطبيعي لنبض القلب للشباب اللي عندو 30 عام؟",
+      "speciality": "Cardiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture parfaitement l'essence de la question originale. La réponse est factuellement exacte, directe et médicalement sûre, mais reste très concise sans mention des variations individuelles ou conseil de suivi."
+    }
+  },
+  {
+    "original_item": {
+      "question": "شنو هو السبب ديال وجود كرة فالبطن، وجع، وغازات؟",
+      "speciality": "Internal Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture parfaitement l'essence de la question originale. La réponse oriente correctement vers une consultation médicale sans halluciner ni spéculer, mais manque d'empathie et de détails ciblés sur les symptômes."
+    }
+  },
+  {
+    "original_item": {
+      "question": "فاش كيشكي الواحد من ألم المفاصل، شنو الشروط لي خاص توضع في الاعتبار؟",
+      "speciality": "General Medicine"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 4,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte capture l'essence du sujet principal mais reste trop minimal sans détails sur les symptômes. La réponse est globalement pertinente, factuelle et sécuritaire en recommandant une consultation, même si elle pourrait être plus exhaustive et empathique."
+    }
+  },
+  {
+    "original_item": {
+      "question": "بغيت نعرف واش مرض الزهايمر يمكن ينتقل وراثيا؟",
+      "speciality": "Anesthesiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 5,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte est identique à la question originale, capturant parfaitement son essence. La réponse est factuelle, directe et médicalement sûre en recommandant une consultation, mais pourrait être légèrement plus empathique."
+    }
+  },
+  {
+    "original_item": {
+      "question": "عندي وجع دائم فالجسم كامل، واش طبيعي؟",
+      "speciality": "Anesthesiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte résume fidèlement les symptômes principaux de la question. La réponse oriente correctement vers une consultation médicale sans hallucination, mais manque d'empathie et de précision sur la normalité du symptôme."
+    }
+  },
+  {
+    "original_item": {
+      "question": "عندي أعراض شبيهة بالأنفلونزا من بعد ما خديت شي دوا ديال الضغط العالي.",
+      "speciality": "Cardiology"
+    },
+    "evaluation": {
+      "scores": {
+        "context_relevance": 5,
+        "answer_relevance": 4,
+        "faithfulness": 5,
+        "professionalism": 4
+      },
+      "justification": "Le contexte est identique à la question et capture parfaitement les symptômes décrits. La réponse demande des précisions utiles de façon ciblée et sécuritaire sans hallucination, mais manque d'empathie et reste assez directe."
+    }
+  }
+]

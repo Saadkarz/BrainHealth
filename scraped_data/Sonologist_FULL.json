@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.icliniq.com/qa/lipoma/what-findings-are-seen-in-an-abdomen-ultrasound-for-lipoma",
+    "question": "What is the ultrasound signature of lipoma?",
+    "context_question": "Hello doctor, I have had an abdominal ultrasound for a suspected small superficial lipoma. However, the sonographer advised that nothing showed and that the tissue was normal.",
+    "question_patient": "Hello doctor, I have had an abdominal ultrasound for a suspected small superficial lipoma. However, the sonographer advised that nothing showed and that the tissue was normal. I would be grateful if you could review the attached images and give your opinion. Kindly help.",
+    "answer_doctor": "Hello, Welcome to icliniq.com. I read your query and can understand your concern. I have gone through your ultrasound report ( attachments removed to protect the patient's identity ). The epidermis and dermis cannot be differentiated. They appear together as a thin, hyperechoic layer. The subcutaneous layer appears hypoechoic on ultrasound, with two components: hypoechoic fat interspersed with hyperechoic linear echoes running mostly parallel to the skin, which represent connective tissue septa. Veins and nerves can be visualized within the subcutaneous layer. Fascia appears as a linear hyperechoic layer. Your ultrasound report of soft tissue is within the normal limit. The report is normal. However, please consult your physician. I hope I have answered your question. Let me know if I can assist you further. Regards.",
+    "specialty": "Sonologist",
+    "article_title": [
+      {
+        "title": "epidermis",
+        "link": "https://www.icliniq.com/articles/skin-and-beauty/epidermis"
+      }
+    ]
+  }
+]
